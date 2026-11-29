@@ -69,7 +69,7 @@ export function SideMenuDrawer({
     >
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-[#111111]/45 transition-opacity duration-300"
+        className="fixed inset-0 bg-[#2B1810]/45 transition-opacity duration-300"
         onClick={onClose}
         aria-hidden="true"
       />
@@ -77,13 +77,13 @@ export function SideMenuDrawer({
       {/* Drawer Panel */}
       <div
         ref={drawerRef}
-        className="relative z-10 flex h-full w-full max-w-xl flex-col justify-between border-l border-[#E5E7EB] bg-[#FCFBF8] p-6 shadow-2xl transition-transform duration-300 ease-out sm:p-10"
+        className="relative z-10 flex h-full w-full max-w-xl flex-col justify-between border-l border-[#2B1810/12] bg-[#FCFBF8] p-6 shadow-2xl transition-transform duration-300 ease-out sm:p-10"
       >
         {/* Top Header */}
-        <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-5">
+        <div className="flex items-center justify-between border-b border-[#2B1810/12] pb-5">
           <div className="flex items-center gap-2">
-            <span className="h-2 w-2 bg-[#FF6A00]" aria-hidden="true" />
-            <span className="text-xs font-mono font-semibold uppercase tracking-[0.2em] text-[#111111]">
+            <span className="h-2 w-2 bg-[#F45A0A]" aria-hidden="true" />
+            <span className="text-xs font-mono font-semibold uppercase tracking-[0.2em] text-[#2B1810]">
               Directory Index
             </span>
           </div>
@@ -91,7 +91,7 @@ export function SideMenuDrawer({
             ref={closeButtonRef}
             type="button"
             onClick={onClose}
-            className="flex h-10 w-10 items-center justify-center rounded-none border border-[#E5E7EB] bg-[#FFFFFF] text-[#111111] transition-colors hover:border-[#111111] hover:text-[#FF6A00]"
+            className="flex h-10 w-10 items-center justify-center rounded-none border border-[#2B1810/12] bg-[#FFFFFF] text-[#2B1810] transition-colors hover:border-[#2B1810] hover:text-[#F45A0A]"
             aria-label="Close navigation menu"
           >
             <X className="h-5 w-5" />
@@ -100,7 +100,7 @@ export function SideMenuDrawer({
 
         {/* Menu Items List */}
         <nav aria-label="Expanded Site Directory" className="my-6 flex-1 overflow-y-auto pr-2">
-          <ul className="divide-y divide-[#E5E7EB]">
+          <ul className="divide-y divide-[#2B1810/12]">
             {MENU_ITEMS.map((item, index) => (
               <li
                 key={item.href}
@@ -115,19 +115,19 @@ export function SideMenuDrawer({
                   className="group flex items-baseline justify-between py-3.5 transition-colors hover:pl-2"
                 >
                   <div className="flex items-baseline gap-4">
-                    <span className="text-xs font-mono text-[#6B7280] group-hover:text-[#FF6A00]">
+                    <span className="text-xs font-mono text-[#6A625C] group-hover:text-[#F45A0A]">
                       {item.index}
                     </span>
                     <div>
-                      <span className="text-base font-semibold text-[#111111] transition-colors group-hover:text-[#FF6A00]">
+                      <span className="text-base font-semibold text-[#2B1810] transition-colors group-hover:text-[#F45A0A]">
                         {item.label}
                       </span>
-                      <span className="mt-0.5 block text-xs text-[#6B7280]">
+                      <span className="mt-0.5 block text-xs text-[#6A625C]">
                         {item.tagline}
                       </span>
                     </div>
                   </div>
-                  <ArrowRight className="h-4 w-4 text-[#6B7280] opacity-0 transition-all group-hover:translate-x-1 group-hover:text-[#FF6A00] group-hover:opacity-100" />
+                  <ArrowRight className="h-4 w-4 text-[#6A625C] opacity-0 transition-all group-hover:translate-x-1 group-hover:text-[#F45A0A] group-hover:opacity-100" />
                 </Link>
               </li>
             ))}
@@ -135,15 +135,15 @@ export function SideMenuDrawer({
         </nav>
 
         {/* Bottom Contact & CTA */}
-        <div className="border-t border-[#E5E7EB] pt-6">
-          <div className="mb-5 flex flex-col gap-2 text-xs font-mono text-[#6B7280]">
+        <div className="border-t border-[#2B1810/12] pt-6">
+          <div className="mb-5 flex flex-col gap-2 text-xs font-mono text-[#6A625C]">
             <div className="flex items-center gap-2">
-              <MapPin className="h-3.5 w-3.5 text-[#FF6A00]" />
+              <MapPin className="h-3.5 w-3.5 text-[#F45A0A]" />
               <span>{site.contact.headquarters}</span>
             </div>
             <div className="flex items-center gap-2">
-              <Mail className="h-3.5 w-3.5 text-[#FF6A00]" />
-              <a href={`mailto:${site.contact.email}`} className="hover:text-[#111111]">
+              <Mail className="h-3.5 w-3.5 text-[#F45A0A]" />
+              <a href={`mailto:${site.contact.email}`} className="hover:text-[#2B1810]">
                 {site.contact.email}
               </a>
             </div>
@@ -152,7 +152,7 @@ export function SideMenuDrawer({
           <Link
             href={cta.primary.href}
             onClick={onClose}
-            className="flex w-full items-center justify-center gap-2 border border-[#FF6A00] bg-[#FF6A00] px-6 py-3.5 text-sm font-semibold uppercase tracking-wider text-[#FFFFFF] transition-all hover:bg-[#111111] hover:border-[#111111]"
+            className="flex w-full items-center justify-center gap-2 border border-[#F45A0A] bg-[#F45A0A] px-6 py-3.5 text-sm font-semibold uppercase tracking-wider text-[#FFFFFF] transition-all hover:bg-[#2B1810] hover:border-[#2B1810]"
           >
             <span>Discuss a School Partnership</span>
             <ArrowRight className="h-4 w-4" />

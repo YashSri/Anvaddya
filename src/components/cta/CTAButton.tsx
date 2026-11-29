@@ -12,17 +12,17 @@ interface CTAButtonProps {
 export function CTAButton({
   href = "/contact",
   label = "Start a Conversation",
-  metaText = "SCHOOLS | PARTNERSHIPS | IMPACT",
+  metaText = "Schools · Partnerships · Impact",
 }: CTAButtonProps) {
   return (
     <div className="flex flex-wrap items-center gap-4 sm:gap-6 pt-4">
       <Link
         href={href}
-        className="group relative inline-flex items-center gap-3 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#111111] transition-all duration-200 hover:bg-[#FCFBF8] hover:shadow-md active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        className="group relative inline-flex items-center gap-3 rounded-full bg-[#FCFBF8] px-7 py-3.5 text-sm font-semibold text-[#2B1810] transition-all duration-200 hover:bg-[#E9D8C0] hover:shadow-md active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FCFBF8]"
         aria-label={`${label} — Partnership inquiries`}
       >
         <span className="tracking-tight">{label}</span>
-        <span className="flex h-5 w-5 items-center justify-center text-[#FF6A00] transition-transform duration-200 ease-out group-hover:translate-x-1">
+        <span className="flex h-5 w-5 items-center justify-center text-[#F45A0A] transition-transform duration-200 ease-out group-hover:translate-x-1">
           <svg
             viewBox="0 0 16 16"
             fill="none"

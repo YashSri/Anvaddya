@@ -59,7 +59,7 @@ export function ExploreOrbitSection() {
       ref={sectionRef}
       id="explore-orbit"
       aria-label="Explore Orbit — All Programme Sections"
-      className="relative overflow-hidden bg-[#FCFBF8] py-16 sm:py-24 lg:py-28 border-b border-[#E5E7EB]"
+      className="on-night relative overflow-hidden bg-[#2B1810] text-[#FCFBF8] py-16 sm:py-24 lg:py-28 border-b border-[#E9D8C0]/16"
     >
       {/* 2D Animated Blueprint Background */}
       <ExploreBackground inView={inView} activeCardIndex={activeCardIndex} />

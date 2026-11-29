@@ -5,7 +5,6 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { StickyCta } from "@/components/StickyCta";
-import { SitePreloader } from "@/components/preloader/SitePreloader";
 import { AmbientBlueprintLayer } from "@/components/shared/AmbientBlueprintLayer";
 import { site } from "@/content/site";
 import "./globals.css";
@@ -45,7 +44,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#FF6A00",
+  themeColor: "#F45A0A",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -56,13 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       suppressHydrationWarning
       className={`${inter.variable} ${manrope.variable} ${serif.variable}`}
     >
-      <head>
-        <meta httpEquiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-        <meta httpEquiv="Pragma" content="no-cache" />
-        <meta httpEquiv="Expires" content="0" />
-      </head>
       <body suppressHydrationWarning>
-        <SitePreloader />
         <AmbientBlueprintLayer />
         <a
           href="#main"
@@ -88,7 +81,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 legalName: site.legalName,
                 url: site.url,
                 email: site.contact.email,
-                logo: `${site.url}/icon.svg`,
+                logo: `${site.url}/logo-flame.png`,
                 address: {
                   "@type": "PostalAddress",
                   addressLocality: "Greater Noida",

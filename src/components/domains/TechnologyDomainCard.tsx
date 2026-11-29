@@ -41,16 +41,16 @@ export function TechnologyDomainCard({
       onKeyDown={handleKeyDown}
       aria-label={`${domain.title} domain details`}
       aria-current={isActive ? "true" : undefined}
-      className={`group relative flex h-[380px] sm:h-[410px] w-[290px] sm:w-[320px] lg:w-[340px] xl:w-[355px] shrink-0 overflow-hidden rounded-2xl bg-white select-none transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#FF6A00] focus:ring-offset-2 ${
+      className={`group relative flex h-[380px] sm:h-[410px] w-[290px] sm:w-[320px] lg:w-[340px] xl:w-[355px] shrink-0 overflow-hidden rounded-2xl bg-white select-none transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#F45A0A] focus:ring-offset-2 ${
         isActive
-          ? "border-2 border-[#FF6A00] shadow-lg -translate-y-1"
-          : "border border-[#E5E7EB] shadow-xs hover:border-gray-400 hover:shadow-md hover:-translate-y-0.5"
+          ? "border-2 border-[#F45A0A] shadow-lg -translate-y-1"
+          : "border border-[#2B1810]/12 shadow-xs hover:border-[#2B1810]/35 hover:shadow-md hover:-translate-y-0.5"
       }`}
     >
-      {/* Top connector node for active card (Tony Stark circuit alignment) */}
+      {/* Top connector node for active card */}
       {isActive && (
         <span
-          className="absolute -top-1.5 left-1/2 -translate-x-1/2 h-3 w-3 bg-[#FF6A00] rounded-xs z-30 shadow-xs"
+          className="absolute -top-1.5 left-1/2 -translate-x-1/2 h-3 w-3 bg-[#F45A0A] rounded-xs z-30 shadow-xs"
           aria-hidden="true"
         />
       )}
@@ -68,7 +68,7 @@ export function TechnologyDomainCard({
           rx="15"
           ry="15"
           fill="none"
-          stroke="#FF6A00"
+          stroke="#F45A0A"
           strokeWidth="1.6"
           pathLength="100"
           strokeDasharray="12 88"
@@ -82,10 +82,10 @@ export function TechnologyDomainCard({
       <div className="flex w-[50%] flex-col justify-between p-5 sm:p-6 bg-white z-10">
         {/* Top: Two-digit sequence number with dash */}
         <div className="flex items-center gap-1.5 font-mono text-xs">
-          <span className={`font-bold ${isActive ? "text-[#FF6A00]" : "text-[#111111]"}`}>
+          <span className={`font-bold ${isActive ? "text-[#F45A0A]" : "text-[#2B1810]"}`}>
             {domain.num}
           </span>
-          <span className="text-[#D1D5DB]">—</span>
+          <span className="text-[#E9D8C0]">—</span>
         </div>
 
         {/* Center: Outline Icon + Title + Descriptor */}
@@ -93,17 +93,17 @@ export function TechnologyDomainCard({
           <div className="mb-3">
             <DomainIcon
               name={domain.iconName}
-              className={`h-7 w-7 transition-colors duration-200 ${
-                isActive ? "text-[#FF6A00]" : "text-[#FF6A00] group-hover:scale-110"
+              className={`h-7 w-7 transition-colors duration-200 text-[#F45A0A] ${
+                isActive ? "" : "group-hover:scale-110"
               }`}
             />
           </div>
 
-          <h3 className="font-sans text-lg font-bold leading-tight text-[#111111] group-hover:text-[#FF6A00] transition-colors sm:text-xl">
+          <h3 className="font-sans text-lg font-bold leading-tight text-[#2B1810] group-hover:text-[#F45A0A] transition-colors sm:text-xl">
             {domain.title}
           </h3>
 
-          <p className="mt-2 text-xs leading-relaxed text-[#6B7280] line-clamp-3">
+          <p className="mt-2 text-xs leading-relaxed text-[#6A625C] line-clamp-3">
             {domain.desc}
           </p>
         </div>
@@ -119,8 +119,8 @@ export function TechnologyDomainCard({
             aria-label={`Open details for ${domain.title}`}
             className={`flex h-9 w-9 items-center justify-center rounded-full transition-all duration-200 active:scale-95 ${
               isActive
-                ? "bg-[#FF6A00] text-white shadow-sm"
-                : "bg-white border border-[#E5E7EB] text-[#111111] group-hover:border-[#111111] group-hover:text-[#FF6A00]"
+                ? "bg-[#F45A0A] text-white shadow-sm"
+                : "bg-white border border-[#2B1810]/15 text-[#2B1810] group-hover:border-[#2B1810] group-hover:text-[#F45A0A]"
             }`}
           >
             <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
@@ -129,7 +129,7 @@ export function TechnologyDomainCard({
       </div>
 
       {/* RIGHT HALF (~50% width): High-Quality Cover Image */}
-      <div className="relative w-[50%] h-full overflow-hidden bg-[#F3F4F6]">
+      <div className="relative w-[50%] h-full min-h-[380px] sm:min-h-[410px] shrink-0 overflow-hidden bg-[#E9D8C0]/30">
         <Image
           src={domain.image}
           alt={domain.title}

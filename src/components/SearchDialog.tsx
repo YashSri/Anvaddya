@@ -151,16 +151,16 @@ export function SearchDialog({
     >
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-[#111111]/40 transition-opacity"
+        className="fixed inset-0 bg-[#2B1810]/40 transition-opacity"
         onClick={onClose}
         aria-hidden="true"
       />
 
       {/* Modal Dialog */}
-      <div className="relative w-full max-w-2xl overflow-hidden rounded-none border border-[#E5E7EB] bg-[#FFFFFF] shadow-2xl transition-all">
+      <div className="relative w-full max-w-2xl overflow-hidden rounded-none border border-[#2B1810/12] bg-[#FFFFFF] shadow-2xl transition-all">
         {/* Top Search Bar */}
-        <div className="flex items-center gap-3 border-b border-[#E5E7EB] px-4 py-3 sm:px-6">
-          <Search className="h-5 w-5 text-[#FF6A00]" aria-hidden="true" />
+        <div className="flex items-center gap-3 border-b border-[#2B1810/12] px-4 py-3 sm:px-6">
+          <Search className="h-5 w-5 text-[#F45A0A]" aria-hidden="true" />
           <input
             id={searchInputId}
             ref={inputRef}
@@ -171,13 +171,13 @@ export function SearchDialog({
               setSelectedIndex(0);
             }}
             placeholder="Search programme, domains, outcomes, or questions..."
-            className="w-full bg-transparent text-[0.95rem] text-[#111111] placeholder:text-[#6B7280] focus:outline-none"
+            className="w-full bg-transparent text-[0.95rem] text-[#2B1810] placeholder:text-[#6A625C] focus:outline-none"
           />
           {query && (
             <button
               type="button"
               onClick={() => setQuery("")}
-              className="p-1 text-[#6B7280] hover:text-[#111111]"
+              className="p-1 text-[#6A625C] hover:text-[#2B1810]"
               aria-label="Clear search query"
             >
               <X className="h-4 w-4" />
@@ -186,7 +186,7 @@ export function SearchDialog({
           <button
             type="button"
             onClick={onClose}
-            className="rounded-none border border-[#E5E7EB] px-2 py-1 text-xs font-mono text-[#6B7280] hover:border-[#111111] hover:text-[#111111]"
+            className="rounded-none border border-[#2B1810/12] px-2 py-1 text-xs font-mono text-[#6A625C] hover:border-[#2B1810] hover:text-[#2B1810]"
             aria-label="Close search"
           >
             ESC
@@ -197,8 +197,8 @@ export function SearchDialog({
         <div className="max-h-[60vh] overflow-y-auto p-2 sm:p-4">
           {filtered.length === 0 ? (
             <div className="py-12 text-center">
-              <p className="text-sm text-[#6B7280]">No results found for “{query}”.</p>
-              <p className="mt-1 text-xs text-[#6B7280]">Try searching for “Robotics”, “Curriculum”, or “Schools”.</p>
+              <p className="text-sm text-[#6A625C]">No results found for “{query}”.</p>
+              <p className="mt-1 text-xs text-[#6A625C]">Try searching for “Robotics”, “Curriculum”, or “Schools”.</p>
             </div>
           ) : (
             <ul className="space-y-1">
@@ -212,26 +212,26 @@ export function SearchDialog({
                       onMouseEnter={() => setSelectedIndex(index)}
                       className={`group flex items-center justify-between border px-4 py-3 transition-colors ${
                         isSelected
-                          ? "border-[#FF6A00] bg-[#FCFBF8]"
-                          : "border-transparent hover:border-[#E5E7EB] hover:bg-[#FCFBF8]"
+                          ? "border-[#F45A0A] bg-[#FCFBF8]"
+                          : "border-transparent hover:border-[#2B1810/12] hover:bg-[#FCFBF8]"
                       }`}
                     >
                       <div className="flex-1 pr-4">
                         <div className="flex items-center gap-2">
-                          <span className="text-xs font-mono font-medium uppercase tracking-wider text-[#FF6A00]">
+                          <span className="text-xs font-mono font-medium uppercase tracking-wider text-[#F45A0A]">
                             {item.category}
                           </span>
-                          <span className="text-sm font-semibold text-[#111111]">
+                          <span className="text-sm font-semibold text-[#2B1810]">
                             {item.title}
                           </span>
                         </div>
-                        <p className="mt-1 text-xs leading-relaxed text-[#6B7280]">
+                        <p className="mt-1 text-xs leading-relaxed text-[#6A625C]">
                           {item.description}
                         </p>
                       </div>
-                      <div className="flex items-center gap-1 text-xs font-mono text-[#6B7280] opacity-0 transition-opacity group-hover:opacity-100">
+                      <div className="flex items-center gap-1 text-xs font-mono text-[#6A625C] opacity-0 transition-opacity group-hover:opacity-100">
                         <span>Select</span>
-                        <ArrowRight className="h-3 w-3 text-[#FF6A00]" />
+                        <ArrowRight className="h-3 w-3 text-[#F45A0A]" />
                       </div>
                     </Link>
                   </li>
@@ -242,11 +242,11 @@ export function SearchDialog({
         </div>
 
         {/* Footer shortcuts */}
-        <div className="flex items-center justify-between border-t border-[#E5E7EB] bg-[#FCFBF8] px-4 py-2.5 text-[0.75rem] font-mono text-[#6B7280]">
+        <div className="flex items-center justify-between border-t border-[#2B1810/12] bg-[#FCFBF8] px-4 py-2.5 text-[0.75rem] font-mono text-[#6A625C]">
           <div className="flex items-center gap-4">
             <span className="inline-flex items-center gap-1">
-              <span className="rounded border border-[#E5E7EB] bg-[#FFFFFF] px-1 py-0.5 text-[0.65rem]">↑</span>
-              <span className="rounded border border-[#E5E7EB] bg-[#FFFFFF] px-1 py-0.5 text-[0.65rem]">↓</span>
+              <span className="rounded border border-[#2B1810/12] bg-[#FFFFFF] px-1 py-0.5 text-[0.65rem]">↑</span>
+              <span className="rounded border border-[#2B1810/12] bg-[#FFFFFF] px-1 py-0.5 text-[0.65rem]">↓</span>
               Navigate
             </span>
             <span className="inline-flex items-center gap-1">
@@ -254,7 +254,7 @@ export function SearchDialog({
               Open
             </span>
           </div>
-          <span className="uppercase tracking-widest text-[#FF6A00]">Anvaddya Orbit Index</span>
+          <span className="uppercase tracking-widest text-[#F45A0A]">Anvaddya Orbit Index</span>
         </div>
       </div>
     </div>

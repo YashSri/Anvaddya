@@ -83,23 +83,23 @@ export function ProgrammeDropdown({ className = "" }: { className?: string }) {
         aria-expanded={isOpen}
         aria-haspopup="true"
         aria-controls="programme-dropdown-menu"
-        className={`group relative inline-flex items-center gap-1.5 py-2 text-[0.92rem] font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-[#FF6A00] focus:ring-offset-2 rounded-sm ${
+        className={`group relative inline-flex items-center gap-1.5 py-2 text-[0.92rem] font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-[#F45A0A] focus:ring-offset-2 rounded-sm ${
           isProgrammeActive
-            ? "text-[#FF6A00] font-semibold"
-            : "text-[#111111] hover:text-[#FF6A00]"
+            ? "text-[#F45A0A] font-semibold"
+            : "text-[#2B1810] hover:text-[#F45A0A]"
         }`}
       >
         <span>Programme</span>
         <ChevronDown
           className={`h-3.5 w-3.5 transition-transform duration-200 ease-out ${
-            isOpen ? "rotate-180 text-[#FF6A00]" : "text-[#6B7280] group-hover:text-[#FF6A00]"
+            isOpen ? "rotate-180 text-[#F45A0A]" : "text-[#6A625C] group-hover:text-[#F45A0A]"
           }`}
           aria-hidden="true"
         />
 
         {/* Animated thin orange underline */}
         <span
-          className={`absolute bottom-0 left-0 h-[2px] w-full bg-[#FF6A00] transition-transform duration-200 ease-out origin-left ${
+          className={`absolute bottom-0 left-0 h-[2px] w-full bg-[#F45A0A] transition-transform duration-200 ease-out origin-left ${
             isProgrammeActive
               ? "scale-x-100"
               : "scale-x-0 group-hover:scale-x-100"
@@ -119,7 +119,7 @@ export function ProgrammeDropdown({ className = "" }: { className?: string }) {
             : "invisible opacity-0 -translate-y-1.5 pointer-events-none"
         }`}
       >
-        <div className="w-[330px] rounded-xl border border-[#E5E7EB] bg-[#FFFFFF] p-2 shadow-xl shadow-[#111111]/5">
+        <div className="w-[330px] rounded-xl border border-[#2B1810]/12 bg-[#FFFFFF] p-2 shadow-xl shadow-[#2B1810]/5">
           <ul className="space-y-1">
             {PROGRAMME_ITEMS.map((item) => {
               const isChildActive = pathname === item.href;
@@ -131,19 +131,19 @@ export function ProgrammeDropdown({ className = "" }: { className?: string }) {
                     aria-current={isChildActive ? "page" : undefined}
                     className={`group/item flex flex-col rounded-lg p-2.5 transition-colors ${
                       isChildActive
-                        ? "bg-[#FCFBF8] border border-[#FF6A00]/30"
-                        : "hover:bg-[#FCFBF8]"
+                        ? "bg-[#FCFBF8] border border-[#F45A0A]/30"
+                        : "hover:bg-[#E9D8C0]/45"
                     }`}
                   >
                     <div className="flex items-center justify-between">
-                      <span className="text-[0.88rem] font-semibold text-[#111111] group-hover/item:text-[#FF6A00] transition-colors">
+                      <span className="text-[0.88rem] font-semibold text-[#2B1810] group-hover/item:text-[#F45A0A] transition-colors">
                         {item.title}
                       </span>
-                      <span className="text-[0.65rem] font-mono font-medium uppercase tracking-wider text-[#FF6A00]">
+                      <span className="text-[0.65rem] font-mono font-medium uppercase tracking-wider text-[#F45A0A]">
                         {item.stage}
                       </span>
                     </div>
-                    <span className="mt-0.5 text-xs leading-normal text-[#6B7280]">
+                    <span className="mt-0.5 text-xs leading-normal text-[#6A625C]">
                       {item.description}
                     </span>
                   </Link>

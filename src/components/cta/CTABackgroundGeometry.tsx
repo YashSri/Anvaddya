@@ -22,9 +22,9 @@ export function CTABackgroundGeometry({ inView = true }: CTABackgroundGeometryPr
       >
         <defs>
           <radialGradient id="cta-inner-shade" cx="65%" cy="50%" r="55%">
-            <stop offset="0%" stopColor="#4A1303" stopOpacity="0.85" />
-            <stop offset="65%" stopColor="#5E1A04" stopOpacity="0.6" />
-            <stop offset="100%" stopColor="#8D2D09" stopOpacity="0" />
+            <stop offset="0%" stopColor="#B83B04" stopOpacity="0.55" />
+            <stop offset="65%" stopColor="#D94B06" stopOpacity="0.35" />
+            <stop offset="100%" stopColor="#F45A0A" stopOpacity="0" />
           </radialGradient>
         </defs>
 
@@ -37,7 +37,7 @@ export function CTABackgroundGeometry({ inView = true }: CTABackgroundGeometryPr
         {/* Main large circular arc across the center-left dividing line */}
         <path
           d="M 680 0 C 580 180, 560 480, 740 680"
-          stroke="#FF6A00"
+          stroke="#D94B06"
           strokeWidth="1.2"
           strokeOpacity="0.75"
           className="transition-all duration-1000 ease-out"
@@ -60,7 +60,7 @@ export function CTABackgroundGeometry({ inView = true }: CTABackgroundGeometryPr
         {/* Right side fine orbital sweep entering the architectural photo */}
         <path
           d="M 850 420 C 1040 380, 1260 430, 1440 360"
-          stroke="#FFA066"
+          stroke="#E9D8C0"
           strokeWidth="1.2"
           strokeOpacity="0.65"
           style={{
@@ -86,7 +86,7 @@ export function CTABackgroundGeometry({ inView = true }: CTABackgroundGeometryPr
             width="12"
             height="12"
             rx="2.5"
-            fill="#FF6A00"
+            fill="#B83B04"
             stroke="#FFFFFF"
             strokeWidth="1.5"
           />
@@ -97,7 +97,7 @@ export function CTABackgroundGeometry({ inView = true }: CTABackgroundGeometryPr
           cx="710"
           cy="420"
           r="4"
-          fill="#FF6A00"
+          fill="#B83B04"
           className="transition-opacity duration-500 ease-out"
           style={{
             opacity: inView ? 1 : 0,
@@ -110,7 +110,7 @@ export function CTABackgroundGeometry({ inView = true }: CTABackgroundGeometryPr
           cx="1060"
           cy="470"
           r="4"
-          fill="#FF6A00"
+          fill="#B83B04"
           stroke="#FFFFFF"
           strokeWidth="1"
           style={{

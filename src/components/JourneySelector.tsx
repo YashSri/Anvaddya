@@ -1,8 +1,8 @@
 "use client";
 
 import { useRef, useState, type KeyboardEvent } from "react";
+import { CheckCircle2, Clock } from "lucide-react";
 import { stages } from "@/content/journey";
-import { Icon } from "./Icon";
 
 /** Accessible tab interface for the seven curriculum stages (WAI-ARIA tabs pattern). */
 export function JourneySelector() {
@@ -24,20 +24,24 @@ export function JourneySelector() {
   };
 
   return (
-    <div>
-      {/* progress rail */}
+    <div className="w-full">
+      {/* Progress rail */}
       <div className="relative">
         {/* Rail spans first-to-last column centre (each column is 1/7 wide, so inset 1/14 each side). */}
-        <div aria-hidden className="absolute left-[calc(100%/14)] right-[calc(100%/14)] top-[1.375rem] hidden h-px bg-white/15 md:block">
+        <div
+          aria-hidden
+          className="absolute left-[calc(100%/14)] right-[calc(100%/14)] top-[1.375rem] hidden h-[2px] bg-[#2B1810/12] md:block"
+        >
           <div
-            className="h-px bg-brand-500 transition-[width] duration-500"
+            className="h-full bg-[#F45A0A] transition-[width] duration-300 ease-out"
             style={{ width: `${(active / (stages.length - 1)) * 100}%` }}
           />
         </div>
+
         <div
           role="tablist"
           aria-label="Curriculum stages"
-          className="relative -mx-4 flex snap-x gap-2 overflow-x-auto px-4 pb-2 md:mx-0 md:grid md:grid-cols-7 md:overflow-visible md:px-0"
+          className="relative -mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-3 md:mx-0 md:grid md:grid-cols-7 md:overflow-visible md:px-0"
         >
           {stages.map((s, i) => {
             const selected = i === active;
@@ -54,22 +58,22 @@ export function JourneySelector() {
                 tabIndex={selected ? 0 : -1}
                 onClick={() => setActive(i)}
                 onKeyDown={onKeyDown}
-                className="group flex shrink-0 snap-start flex-col items-start gap-3 text-left md:items-center md:text-center"
+                className="group flex shrink-0 snap-start flex-col items-start gap-2.5 text-left md:items-center md:text-center focus:outline-none"
               >
                 <span
-                  className={`flex h-11 min-w-11 items-center justify-center rounded-full border px-3 text-sm font-bold transition-colors ${
+                  className={`flex h-11 w-11 items-center justify-center rounded-full border text-xs font-mono font-bold transition-all duration-200 ${
                     selected
-                      ? "border-brand-500 bg-brand-500 text-ink"
+                      ? "border-[#F45A0A] bg-[#F45A0A] text-white shadow-sm scale-105"
                       : i < active
-                        ? "border-brand-500 bg-night-900 text-brand-300"
-                        : "border-white/25 bg-night-900 text-white/70 group-hover:border-brand-300"
+                        ? "border-[#F45A0A] bg-white text-[#F45A0A]"
+                        : "border-[#2B1810/12] bg-white text-[#6A625C] group-hover:border-[#2B1810] group-hover:text-[#2B1810]"
                   }`}
                 >
                   {s.short}
                 </span>
                 <span
-                  className={`whitespace-nowrap text-xs font-bold uppercase tracking-[0.16em] ${
-                    selected ? "text-white" : "text-white/55 group-hover:text-white/85"
+                  className={`whitespace-nowrap font-mono text-[0.68rem] font-bold uppercase tracking-[0.16em] transition-colors ${
+                    selected ? "text-[#F45A0A]" : "text-[#6A625C] group-hover:text-[#2B1810]"
                   }`}
                 >
                   {s.name}
@@ -80,33 +84,52 @@ export function JourneySelector() {
         </div>
       </div>
 
+      {/* Stage Detail Card */}
       <div
+        key={stage.id}
         role="tabpanel"
         id={`stage-panel-${stage.id}`}
         aria-labelledby={`stage-tab-${stage.id}`}
         tabIndex={0}
-        className="mt-10 grid gap-8 rounded-2xl border border-white/10 bg-night-800 p-7 sm:p-10 lg:grid-cols-12"
+        className="mt-8 grid gap-8 rounded-2xl border border-[#2B1810/12] bg-white p-6 sm:p-9 lg:grid-cols-12 shadow-[0_4px_20px_rgba(0,0,0,0.03)] animate-modal-dialog"
       >
-        <div className="lg:col-span-7">
-          <p className="text-sm font-bold uppercase tracking-[0.18em] text-brand-300">
-            {stage.classes} · {stage.focus}
-          </p>
-          <h3 className="display mt-3 text-5xl sm:text-6xl">{stage.name}</h3>
-          <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/80">{stage.summary}</p>
-          {stage.senior ? (
-            <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm text-white/80">
-              <span className="h-2 w-2 rounded-full bg-brand-400" aria-hidden />
-              Senior-school pathway{stage.rhythm ? ` · ${stage.rhythm}` : ""}
+        <div className="lg:col-span-7 flex flex-col justify-between">
+          <div>
+            <div className="flex items-center gap-2">
+              <span className="h-1.5 w-1.5 bg-[#F45A0A]" aria-hidden="true" />
+              <p className="font-mono text-xs font-bold uppercase tracking-[0.16em] text-[#F45A0A]">
+                {stage.classes} · {stage.focus}
+              </p>
+            </div>
+
+            <h3 className="font-sans mt-3 text-4xl sm:text-5xl font-bold tracking-tight text-[#2B1810]">
+              {stage.name}
+            </h3>
+
+            <p className="mt-4 max-w-xl text-base sm:text-lg leading-relaxed text-[#6A625C]">
+              {stage.summary}
             </p>
-          ) : null}
+          </div>
+
+          {stage.senior && (
+            <div className="mt-6 flex items-center gap-2">
+              <span className="inline-flex items-center gap-2 rounded-full border border-[#2B1810/12] bg-[#FCFBF8] px-3.5 py-1.5 text-xs font-semibold text-[#2B1810]">
+                <Clock className="h-3.5 w-3.5 text-[#F45A0A]" />
+                <span>Senior-school pathway{stage.rhythm ? ` · ${stage.rhythm}` : ""}</span>
+              </span>
+            </div>
+          )}
         </div>
-        <div className="lg:col-span-5">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-white/55">What it involves</p>
-          <ul className="mt-4 space-y-3">
+
+        <div className="lg:col-span-5 border-t border-[#2B1810/12] pt-6 lg:border-t-0 lg:border-l lg:pl-8 lg:pt-0">
+          <p className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-[#2B1810] mb-4">
+            WHAT IT INVOLVES
+          </p>
+          <ul className="space-y-3">
             {stage.involves.map((item) => (
-              <li key={item} className="flex gap-3 text-white/90">
-                <Icon name="check" className="mt-1 h-4 w-4 shrink-0 text-brand-400" />
-                {item}
+              <li key={item} className="flex items-start gap-2.5 text-sm text-[#4E4039]">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#F45A0A]" />
+                <span>{item}</span>
               </li>
             ))}
           </ul>

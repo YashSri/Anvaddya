@@ -79,10 +79,10 @@ export function FooterSocialLinks() {
           href={social.href}
           target="_blank"
           rel="noopener noreferrer"
-          className="group flex h-8 w-8 items-center justify-center rounded-sm text-[#4B5563] transition-all duration-200 hover:-translate-y-0.5 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF6A00]"
+          className="group flex h-8 w-8 items-center justify-center rounded-sm text-[#E9D8C0]/80 transition-all duration-200 hover:-translate-y-0.5 hover:text-[#F45A0A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F45A0A]"
           aria-label={`Visit Anvaddya on ${social.name} (opens in a new window)`}
         >
-          {social.icon({ className: "h-4.5 w-4.5 stroke-current transition-colors group-hover:stroke-[#FF6A00]" })}
+          {social.icon({ className: "h-4.5 w-4.5 stroke-current transition-colors group-hover:stroke-[#F45A0A]" })}
         </a>
       ))}
     </div>

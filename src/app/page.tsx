@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { HeroSection } from "@/components/HeroSection";
 import { TechnologyDomainsSection } from "@/components/domains/TechnologyDomainsSection";
+import { MentorNetworkShowcase } from "@/components/mentors/MentorNetworkShowcase";
 import { WhatIsOrbitSection } from "@/components/what-is-orbit/WhatIsOrbitSection";
 import { ExploreOrbitSection } from "@/components/explore/ExploreOrbitSection";
 import { SchoolPartnershipCta } from "@/components/cta/SchoolPartnershipCta";
@@ -21,6 +22,9 @@ export default function HomePage() {
 
       {/* Premium Technology Domains Carousel + Impact Statistics Section */}
       <TechnologyDomainsSection />
+
+      {/* Premium Editorial Mentor Network & Institutional Ecosystem Section */}
+      <MentorNetworkShowcase />
 
       {/* “What Is Orbit?” — Premium Interactive Section */}
       <WhatIsOrbitSection />

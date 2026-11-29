@@ -115,17 +115,17 @@ export function TechnologyCarousel({
         isHoveredRef.current = false;
         setIsDragging(false);
       }}
-      className="relative w-full outline-none focus:ring-1 focus:ring-[#FF6A00]/50 rounded-2xl"
+      className="relative w-full outline-none focus:ring-1 focus:ring-[#F45A0A]/50 rounded-2xl"
       aria-label="Technology Domains Carousel"
       aria-roledescription="carousel"
     >
       {/* Top Circuit Bus Trace (Reference Image matching) */}
       <div className="relative mb-6 h-8 w-full select-none overflow-hidden">
         {/* Subtle Horizontal Circuit Trace Line */}
-        <div className="absolute top-4 left-0 right-0 h-[1.5px] bg-[#E5E7EB]" aria-hidden="true">
+        <div className="absolute top-4 left-0 right-0 h-[1.5px] bg-[#2B1810/12]" aria-hidden="true">
           {/* Active orange glowing segment */}
           <div
-            className="h-full bg-[#FF6A00] transition-all duration-500 ease-out"
+            className="h-full bg-[#F45A0A] transition-all duration-500 ease-out"
             style={{
               width: `${((currentIndex + 1) / domains.length) * 100}%`,
             }}
@@ -133,36 +133,36 @@ export function TechnologyCarousel({
         </div>
 
         {/* Circuit Process Nodes: IDEAS -> EXPERIMENT -> BUILD -> TEST -> IMPACT */}
-        <div className="relative z-10 flex items-center justify-between px-2 font-mono text-[0.62rem] text-[#9CA3AF]">
+        <div className="relative z-10 flex items-center justify-between px-2 font-mono text-[0.62rem] text-[#6A625C]">
           <div className="hidden sm:flex items-center gap-3">
-            <span className="flex items-center gap-1 font-semibold text-[#111111]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#FF6A00]" />
+            <span className="flex items-center gap-1 font-semibold text-[#2B1810]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#F45A0A]" />
               IDEAS
             </span>
-            <span className="text-[#D1D5DB]">──&gt;</span>
-            <span className="flex items-center gap-1 font-semibold text-[#111111]">
-              <span className="h-1.5 w-1.5 rounded-xs bg-[#FF6A00]" />
+            <span className="text-[#2B1810/25]">──&gt;</span>
+            <span className="flex items-center gap-1 font-semibold text-[#2B1810]">
+              <span className="h-1.5 w-1.5 rounded-xs bg-[#F45A0A]" />
               EXPERIMENT
             </span>
-            <span className="text-[#D1D5DB]">──&gt;</span>
-            <span className="flex items-center gap-1 font-semibold text-[#111111]">
-              <span className="h-1.5 w-1.5 rounded-xs bg-[#FF6A00]" />
+            <span className="text-[#2B1810/25]">──&gt;</span>
+            <span className="flex items-center gap-1 font-semibold text-[#2B1810]">
+              <span className="h-1.5 w-1.5 rounded-xs bg-[#F45A0A]" />
               BUILD
             </span>
-            <span className="text-[#D1D5DB]">──&gt;</span>
-            <span className="flex items-center gap-1 font-semibold text-[#111111]">
-              <span className="h-1.5 w-1.5 rounded-xs bg-[#FF6A00]" />
+            <span className="text-[#2B1810/25]">──&gt;</span>
+            <span className="flex items-center gap-1 font-semibold text-[#2B1810]">
+              <span className="h-1.5 w-1.5 rounded-xs bg-[#F45A0A]" />
               TEST
             </span>
-            <span className="text-[#D1D5DB]">──&gt;</span>
-            <span className="flex items-center gap-1 font-semibold text-[#FF6A00]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#FF6A00]" />
+            <span className="text-[#2B1810/25]">──&gt;</span>
+            <span className="flex items-center gap-1 font-semibold text-[#F45A0A]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#F45A0A]" />
               IMPACT
             </span>
           </div>
 
           {/* Far-Right Micro Annotation */}
-          <div className="hidden xl:flex flex-col text-right leading-tight tracking-widest text-[0.55rem] font-bold text-[#9CA3AF]">
+          <div className="hidden xl:flex flex-col text-right leading-tight tracking-widest text-[0.55rem] font-bold text-[#6A625C]">
             <span>REAL CHALLENGES</span>
             <span>REAL LEARNING</span>
           </div>

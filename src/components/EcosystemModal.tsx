@@ -50,22 +50,22 @@ export function EcosystemModal({
     >
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-[#111111]/50 transition-opacity"
+        className="fixed inset-0 bg-[#2B1810]/50 transition-opacity"
         onClick={onClose}
         aria-hidden="true"
       />
 
       {/* Modal Dialog */}
-      <div className="relative z-10 w-full max-w-xl border border-[#111111] bg-[#FFFFFF] p-6 shadow-2xl transition-all sm:p-8">
+      <div className="relative z-10 w-full max-w-xl border border-[#2B1810] bg-[#FFFFFF] p-6 shadow-2xl transition-all sm:p-8">
         {/* Header */}
-        <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-5">
+        <div className="flex items-center justify-between border-b border-[#2B1810/12] pb-5">
           <div className="flex items-center gap-3">
             <BrandMark className="h-9 w-9" />
             <div>
-              <span className="text-[0.68rem] font-mono font-bold uppercase tracking-[0.2em] text-[#FF6A00]">
+              <span className="text-[0.68rem] font-mono font-bold uppercase tracking-[0.2em] text-[#F45A0A]">
                 Architecture Overview
               </span>
-              <h2 id="ecosystem-title" className="text-xl font-bold tracking-tight text-[#111111]">
+              <h2 id="ecosystem-title" className="text-xl font-bold tracking-tight text-[#2B1810]">
                 The Innovation Circuit
               </h2>
             </div>
@@ -74,7 +74,7 @@ export function EcosystemModal({
             ref={closeBtnRef}
             type="button"
             onClick={onClose}
-            className="flex h-9 w-9 items-center justify-center border border-[#E5E7EB] text-[#111111] transition-colors hover:border-[#111111] hover:text-[#FF6A00]"
+            className="flex h-9 w-9 items-center justify-center border border-[#2B1810/12] text-[#2B1810] transition-colors hover:border-[#2B1810] hover:text-[#F45A0A]"
             aria-label="Close overview"
           >
             <X className="h-5 w-5" />
@@ -83,44 +83,44 @@ export function EcosystemModal({
 
         {/* Content */}
         <div className="py-6">
-          <p className="text-sm leading-relaxed text-[#111111]">
+          <p className="text-sm leading-relaxed text-[#2B1810]">
             Anvaddya Orbit translates natural student curiosity into verifiable capability.
             Instead of fragmented workshops or one-off hobby kits, Orbit embeds a structured,
             year-round engineering and research loop into the school day across Classes 1–12.
           </p>
 
           <div className="mt-6 space-y-3.5">
-            <div className="flex items-start gap-3 border border-[#E5E7EB] bg-[#FCFBF8] p-3.5">
-              <CheckCircle2 className="h-4 w-4 shrink-0 text-[#FF6A00] mt-0.5" />
+            <div className="flex items-start gap-3 border border-[#2B1810/12] bg-[#FCFBF8] p-3.5">
+              <CheckCircle2 className="h-4 w-4 shrink-0 text-[#F45A0A] mt-0.5" />
               <div>
-                <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#111111]">
+                <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#2B1810]">
                   Curiosity to Capability
                 </span>
-                <p className="mt-0.5 text-xs text-[#6B7280]">
+                <p className="mt-0.5 text-xs text-[#6A625C]">
                   Structured problem framing, hands-on fabrication, embedded circuits, and iterative debugging.
                 </p>
               </div>
             </div>
 
-            <div className="flex items-start gap-3 border border-[#E5E7EB] bg-[#FCFBF8] p-3.5">
-              <CheckCircle2 className="h-4 w-4 shrink-0 text-[#FF6A00] mt-0.5" />
+            <div className="flex items-start gap-3 border border-[#2B1810/12] bg-[#FCFBF8] p-3.5">
+              <CheckCircle2 className="h-4 w-4 shrink-0 text-[#F45A0A] mt-0.5" />
               <div>
-                <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#111111]">
+                <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#2B1810]">
                   Capability to Evidence
                 </span>
-                <p className="mt-0.5 text-xs text-[#6B7280]">
+                <p className="mt-0.5 text-xs text-[#6A625C]">
                   Authenticated technical logs, competition entries, and comprehensive student portfolios.
                 </p>
               </div>
             </div>
 
-            <div className="flex items-start gap-3 border border-[#E5E7EB] bg-[#FCFBF8] p-3.5">
-              <CheckCircle2 className="h-4 w-4 shrink-0 text-[#FF6A00] mt-0.5" />
+            <div className="flex items-start gap-3 border border-[#2B1810/12] bg-[#FCFBF8] p-3.5">
+              <CheckCircle2 className="h-4 w-4 shrink-0 text-[#F45A0A] mt-0.5" />
               <div>
-                <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#111111]">
+                <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#2B1810]">
                   Campus-Embedded Delivery
                 </span>
-                <p className="mt-0.5 text-xs text-[#6B7280]">
+                <p className="mt-0.5 text-xs text-[#6A625C]">
                   Full-time on-campus STEM specialists, structured hardware inventories, and teacher development.
                 </p>
               </div>
@@ -129,11 +129,11 @@ export function EcosystemModal({
         </div>
 
         {/* Footer Actions */}
-        <div className="flex flex-col gap-3 border-t border-[#E5E7EB] pt-5 sm:flex-row">
+        <div className="flex flex-col gap-3 border-t border-[#2B1810/12] pt-5 sm:flex-row">
           <Link
             href="/programme"
             onClick={onClose}
-            className="flex flex-1 items-center justify-center gap-2 border border-[#E5E7EB] bg-[#FCFBF8] py-3 text-xs font-semibold uppercase tracking-wider text-[#111111] transition-colors hover:border-[#111111]"
+            className="flex flex-1 items-center justify-center gap-2 border border-[#2B1810/12] bg-[#FCFBF8] py-3 text-xs font-semibold uppercase tracking-wider text-[#2B1810] transition-colors hover:border-[#2B1810]"
           >
             <span>Explore Full Programme</span>
             <ArrowRight className="h-3.5 w-3.5" />
@@ -141,7 +141,7 @@ export function EcosystemModal({
           <Link
             href={cta.primary.href}
             onClick={onClose}
-            className="flex flex-1 items-center justify-center gap-2 border border-[#FF6A00] bg-[#FF6A00] py-3 text-xs font-semibold uppercase tracking-wider text-[#FFFFFF] transition-colors hover:bg-[#111111] hover:border-[#111111]"
+            className="flex flex-1 items-center justify-center gap-2 border border-[#F45A0A] bg-[#F45A0A] py-3 text-xs font-semibold uppercase tracking-wider text-[#FFFFFF] transition-colors hover:bg-[#2B1810] hover:border-[#2B1810]"
           >
             <span>Discuss Partnership</span>
             <ArrowRight className="h-3.5 w-3.5" />

@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="8" fill="#431407"/>
-  <circle cx="16" cy="16" r="5.5" fill="#F97316"/>
-  <ellipse cx="16" cy="16" rx="12" ry="5.5" fill="none" stroke="#FED7AA" stroke-width="1.6" transform="rotate(-28 16 16)"/>
-  <circle cx="25.8" cy="10.8" r="2" fill="#FED7AA"/>
+  <rect width="32" height="32" rx="8" fill="#FCFBF8"/>
+  <g transform="translate(7, 2) scale(0.55)">
+    <!-- Flame outer left -->
+    <path d="M18 51 C10 42, 6 30, 12 18 C14 14, 16 10, 19 4 C17 12, 20 20, 24 26 C28 32, 30 38, 24 46 C20 50, 18 51, 18 51Z" fill="#C53D06"/>
+    <!-- Flame middle -->
+    <path d="M20 48 C16 42, 14 36, 18 28 C20 24, 22 18, 24 12 C22 20, 24 26, 26 30 C28 34, 28 40, 24 46 C22 48, 20 48, 20 48Z" fill="#E85D04"/>
+    <!-- Flame inner right -->
+    <path d="M22 44 C20 40, 18 34, 22 26 C24 22, 26 16, 28 10 C26 18, 26 24, 28 28 C30 32, 30 38, 26 42 C24 44, 22 44, 22 44Z" fill="#F48C06"/>
+    <!-- Star sparkle -->
+    <path d="M32 10 L33 7 L34 10 L37 11 L34 12 L33 15 L32 12 L29 11Z" fill="#E85D04"/>
+  </g>
 </svg>

@@ -12,7 +12,7 @@ export function PartnerCTA({
   return (
     <Link
       href={cta.primary.href}
-      className={`group inline-flex items-center justify-center gap-1.5 rounded-[10px] bg-[#FF6A00] font-sans font-medium text-white transition-all duration-200 hover:bg-[#E65F00] active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-[#FF6A00] focus:ring-offset-2 ${
+      className={`group inline-flex items-center justify-center gap-1.5 rounded-[10px] bg-[#F45A0A] font-sans font-medium text-white transition-all duration-200 hover:bg-[#D94B06] active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-[#F45A0A] focus:ring-offset-2 ${
         compact
           ? "px-3.5 py-2 text-xs"
           : "px-5 py-2.5 text-[0.88rem]"

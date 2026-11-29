@@ -11,18 +11,18 @@ export function Breadcrumbs({ trail }: { trail: Crumb[] }) {
   return (
     <>
       <nav aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-ink-soft">
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#6A625C]">
           {items.map((c, i) => {
             const last = i === items.length - 1;
             return (
               <li key={c.href} className="flex items-center gap-1.5">
                 {last ? (
-                  <span aria-current="page" className="font-semibold text-ink">
+                  <span aria-current="page" className="font-semibold text-[#2B1810]">
                     {c.label}
                   </span>
                 ) : (
                   <>
-                    <Link href={c.href} className="inline-block rounded py-1.5 underline-offset-4 hover:text-brand-700 hover:underline">
+                    <Link href={c.href} className="inline-block rounded py-1.5 underline-offset-4 hover:text-[#F45A0A] hover:underline">
                       {c.label}
                     </Link>
                     <Icon name="chevron" className="h-3.5 w-3.5 -rotate-90 opacity-60" />

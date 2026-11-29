@@ -70,7 +70,7 @@ export function AmbientBlueprintLayer() {
           <g className="animate-ambient-arc">
             <path
               d="M 1100 -50 C 1300 200, 1400 450, 1250 700"
-              stroke="#FF6A00"
+              stroke="#F45A0A"
               strokeWidth="0.8"
               strokeDasharray="4 8"
               strokeOpacity="0.25"
@@ -83,20 +83,20 @@ export function AmbientBlueprintLayer() {
               cx="120"
               cy="480"
               r="260"
-              stroke="#E5E7EB"
+              stroke="#2B1810/14"
               strokeWidth="0.8"
               strokeDasharray="6 10"
               strokeOpacity="0.5"
             />
             {/* Small node gliding on arc */}
-            <circle cx="380" cy="480" r="3" fill="#FF6A00" opacity="0.6" className="animate-ambient-dot" />
+            <circle cx="380" cy="480" r="3" fill="#F45A0A" opacity="0.6" className="animate-ambient-dot" />
           </g>
 
           {/* Bottom-Right Orbital Path */}
           <g className="animate-ambient-arc">
             <path
               d="M 900 850 C 1100 700, 1350 800, 1500 650"
-              stroke="#E5E7EB"
+              stroke="#2B1810/14"
               strokeWidth="0.8"
               strokeDasharray="5 7"
               strokeOpacity="0.45"
@@ -104,7 +104,7 @@ export function AmbientBlueprintLayer() {
           </g>
 
           {/* Precise 2D Crosshair Marks */}
-          <g opacity="0.3" stroke="#D1D5DB" strokeWidth="0.8">
+          <g opacity="0.3" stroke="#2B1810/25" strokeWidth="0.8">
             <line x1="240" y1="200" x2="256" y2="200" />
             <line x1="248" y1="192" x2="248" y2="208" />
 
@@ -115,17 +115,17 @@ export function AmbientBlueprintLayer() {
 
         {/* ANIM-BG-03: Floating Anchor Builder Nodes */}
         <div className="absolute top-[18%] left-[12%] animate-drift-slow">
-          <div className="h-2 w-2 rounded-full bg-[#FF6A00]/40 animate-pulse-glow" />
-          <div className="absolute -inset-1 rounded-full border border-[#FF6A00]/25 animate-pulse-glow" />
+          <div className="h-2 w-2 rounded-full bg-[#F45A0A]/40 animate-pulse-glow" />
+          <div className="absolute -inset-1 rounded-full border border-[#F45A0A]/25 animate-pulse-glow" />
         </div>
 
         <div className="absolute top-[55%] right-[14%] animate-drift-reverse">
-          <div className="h-2 w-2 rounded-full bg-[#111111]/30 animate-pulse-glow" />
-          <div className="absolute -inset-1 rounded-full border border-[#D1D5DB]/60 animate-pulse-glow" />
+          <div className="h-2 w-2 rounded-full bg-[#2B1810]/30 animate-pulse-glow" />
+          <div className="absolute -inset-1 rounded-full border border-[#2B1810/25]/60 animate-pulse-glow" />
         </div>
 
         <div className="absolute bottom-[20%] left-[22%] animate-drift-slow">
-          <div className="h-1.5 w-1.5 rounded-xs bg-[#FF6A00]/35 animate-pulse-glow" />
+          <div className="h-1.5 w-1.5 rounded-xs bg-[#F45A0A]/35 animate-pulse-glow" />
         </div>
       </div>
     </div>

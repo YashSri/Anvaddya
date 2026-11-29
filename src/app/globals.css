@@ -1,5 +1,9 @@
 @import "tailwindcss";
 @source "../**/*.{js,ts,jsx,tsx,mdx}";
+@source "../../src/**/*.{js,ts,jsx,tsx,mdx}";
+@source "src/**/*.{js,ts,jsx,tsx,mdx}";
+@source "./src/**/*.{js,ts,jsx,tsx,mdx}";
+@source "./**/*.{js,ts,jsx,tsx,mdx}";
 
 /* ------------------------------------------------------------------
    Anvaddya Orbit design tokens
@@ -13,31 +17,33 @@
 @theme {
   --color-brand-50: #fff7ed;
   --color-brand-100: #ffedd5;
-  --color-brand-200: #fed7aa;
+  --color-brand-200: #E9D8C0;
   --color-brand-300: #fdba74;
-  --color-brand-400: #fb923c;
-  --color-brand-500: #f97316;
-  --color-brand-600: #ea580c;
-  --color-brand-700: #c2410c;
+  --color-brand-400: #FF6A00;
+  --color-brand-500: #F45A0A;
+  --color-brand-600: #F45A0A;
+  --color-brand-700: #D94B06;
   --color-brand-800: #9a3412;
-  --color-brand-900: #7c2d12;
+  --color-brand-900: #2B1810;
 
-  --color-night-700: #5a1d0a;
-  --color-night-800: #4d1808;
-  --color-night-900: #431407;
-  --color-night-950: #2a0c03;
+  --color-night-700: #3D2419;
+  --color-night-800: #2B1810;
+  --color-night-900: #2B1810;
+  --color-night-950: #1C100B;
 
-  --color-ink: #1c1917;
-  --color-ink-soft: #57534e;
-  --color-cream: #fff7ed;
-  --color-line: #f1e4d6;
+  --color-ink: #2B1810;
+  --color-ink-soft: #6A625C;
+  --color-cream: #FCFBF8;
+  --color-froth: #E9D8C0;
+  --color-line: rgba(43, 24, 16, 0.12);
 
-  /* Codex Master Tokens */
-  --color-orbit-orange: #FF6A00;
-  --color-orbit-black: #111111;
-  --color-orbit-muted: #6B7280;
-  --color-orbit-border: #E5E7EB;
+  /* Master Brand Palette Tokens: Orange x Espresso x Coffee Froth */
+  --color-orbit-orange: #F45A0A;
+  --color-orbit-black: #2B1810;
+  --color-orbit-muted: #6A625C;
+  --color-orbit-border: rgba(43, 24, 16, 0.12);
   --color-orbit-bg: #FCFBF8;
+  --color-orbit-froth: #E9D8C0;
   --color-orbit-white: #FFFFFF;
 
   --font-sans: var(--font-inter), var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
@@ -62,51 +68,84 @@
 }
 
 :root {
-  --primary-orange: #FF6A00;
-  --near-black: #111111;
-  --secondary-text: #6B7280;
-  --fine-border: #E5E7EB;
-  --canvas-bg: #FCFBF8;
-  --pure-white: #FFFFFF;
+  --orbit-orange: #F45A0A;
+  --orbit-orange-bright: #FF6A00;
+
+  --orbit-espresso: #2B1810;
+  --orbit-espresso-deep: #1C100B;
+
+  --orbit-froth: #E9D8C0;
+  --orbit-cream: #FCFBF8;
+  --orbit-white: #FFFFFF;
+
+  --orbit-ink: #17110E;
+  --orbit-muted: #6A625C;
+
+  --orbit-line: rgba(43, 24, 16, 0.12);
+  --orbit-line-dark: rgba(233, 216, 192, 0.16);
+
+  --background-primary: var(--orbit-cream);
+  --background-secondary: var(--orbit-froth);
+  --background-dark: var(--orbit-espresso);
+
+  --text-primary: var(--orbit-espresso);
+  --text-secondary: var(--orbit-muted);
+  --text-on-dark: var(--orbit-cream);
+
+  --accent-primary: var(--orbit-orange);
+
+  /* Backward-compatible semantic aliases */
+  --primary-orange: var(--orbit-orange);
+  --near-black: var(--orbit-espresso);
+  --secondary-text: var(--orbit-muted);
+  --fine-border: var(--orbit-line);
+  --canvas-bg: var(--orbit-cream);
+  --pure-white: var(--orbit-white);
 }
 
-/* Bulletproof Explicit Utility Classes */
+/* Explicit Utility Classes */
 .bg-orbit-orange {
-  background-color: #FF6A00 !important;
+  background-color: var(--orbit-orange) !important;
 }
 .text-orbit-orange {
-  color: #FF6A00 !important;
+  color: var(--orbit-orange) !important;
 }
 .border-orbit-orange {
-  border-color: #FF6A00 !important;
+  border-color: var(--orbit-orange) !important;
 }
 .border-orbit-border {
-  border-color: #E5E7EB !important;
+  border-color: var(--orbit-line) !important;
 }
 .bg-orbit-canvas {
-  background-color: #FCFBF8 !important;
+  background-color: var(--orbit-cream) !important;
+}
+.bg-orbit-froth {
+  background-color: var(--orbit-froth) !important;
+}
+.bg-orbit-espresso {
+  background-color: var(--orbit-espresso) !important;
 }
 .bg-orbit-white {
-  background-color: #FFFFFF !important;
+  background-color: var(--orbit-white) !important;
 }
 
-/* Pill buttons matching Image 2 */
+/* Primary & Secondary Pills */
 .btn-orange-pill {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
   border-radius: 9999px;
-  background-color: #FF6A00;
+  background-color: var(--orbit-orange);
   color: #FFFFFF;
   font-weight: 600;
   padding: 0.85rem 1.75rem;
   font-size: 0.875rem;
   transition: all 0.2s ease;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 1px 3px rgba(43, 24, 16, 0.08);
 }
 .btn-orange-pill:hover {
-  background-color: #E65F00;
+  background-color: #D94B06;
   transform: translateY(-1px);
 }
 .btn-orange-pill:active {
@@ -119,17 +158,17 @@
   justify-content: center;
   gap: 0.5rem;
   border-radius: 9999px;
-  background-color: #FFFFFF;
-  border: 1px solid #D1D5DB;
-  color: #111111;
+  background-color: transparent;
+  border: 1px solid var(--orbit-espresso);
+  color: var(--orbit-espresso);
   font-weight: 600;
   padding: 0.85rem 1.75rem;
   font-size: 0.875rem;
   transition: all 0.2s ease;
 }
 .btn-white-pill:hover {
-  border-color: #111111;
-  background-color: #FCFBF8;
+  background-color: var(--orbit-espresso);
+  color: var(--orbit-cream);
   transform: translateY(-1px);
 }
 .btn-white-pill:active {
@@ -142,19 +181,22 @@
     -webkit-text-size-adjust: 100%;
   }
   body {
-    @apply bg-white font-sans text-ink antialiased;
+    background-color: var(--orbit-cream);
+    color: var(--orbit-espresso);
+    @apply font-sans antialiased;
     text-rendering: optimizeLegibility;
   }
   ::selection {
-    @apply bg-brand-200 text-ink;
+    background-color: var(--orbit-froth);
+    color: var(--orbit-espresso);
   }
   :focus-visible {
-    outline: 3px solid var(--color-brand-600);
+    outline: 3px solid var(--orbit-orange);
     outline-offset: 3px;
     border-radius: 4px;
   }
   .on-night :focus-visible {
-    outline-color: var(--color-brand-300);
+    outline-color: var(--orbit-froth);
   }
   [id] {
     scroll-margin-top: 6rem;
@@ -244,7 +286,7 @@
   bottom: -2px;
   width: 100%;
   height: 2px;
-  background-color: #FF6A00;
+  background-color: #F45A0A;
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
@@ -369,5 +411,54 @@
 .animate-letter-wave {
   animation: letterWave 1.4s ease-in-out infinite;
   will-change: transform, opacity;
+}
+
+/* ANIM-HVR-01: Diagonal Corner Expansion Hover */
+.forge-corner-card {
+  position: relative;
+  overflow: hidden;
+}
+.forge-corner {
+  position: absolute;
+  width: 22%;
+  height: 22%;
+  background: rgba(255, 106, 0, 0.06);
+  pointer-events: none;
+  z-index: 1;
+  transition:
+    width 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    height 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    border-radius 0.45s ease;
+}
+.forge-corner-tr {
+  top: 0;
+  right: 0;
+  border-radius: 0 16px 0 100%;
+}
+.forge-corner-bl {
+  bottom: 0;
+  left: 0;
+  border-radius: 0 100% 0 16px;
+}
+.forge-corner-card:hover .forge-corner-tr,
+.forge-corner-card:hover .forge-corner-bl,
+.forge-corner-card:focus-within .forge-corner-tr,
+.forge-corner-card:focus-within .forge-corner-bl {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ambient-arc,
+  .animate-ambient-dot,
+  .animate-ambient-circle,
+  .animate-drift-slow,
+  .animate-drift-reverse,
+  .animate-pulse-glow,
+  .animate-glass-sweep-nav,
+  .animate-signal-packet {
+    animation: none !important;
+  }
 }
 

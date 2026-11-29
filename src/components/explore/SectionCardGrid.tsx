@@ -60,8 +60,8 @@ export function SectionCardGrid({ onHoverCard }: SectionCardGridProps) {
         </div>
       </div>
 
-      {/* FAR-RIGHT VERTICAL INDEX RAIL (matching reference image) */}
-      <div className="hidden 2xl:flex w-10 shrink-0 flex-col justify-center items-center py-4 border-l border-[#E5E7EB] pl-3 select-none">
+      {/* FAR-RIGHT VERTICAL INDEX RAIL */}
+      <div className="hidden 2xl:flex w-10 shrink-0 flex-col justify-center items-center py-4 border-l border-[#E9D8C0]/16 pl-3 select-none">
         <div className="flex flex-col items-center gap-3.5 font-mono text-[11px]">
           {EXPLORE_CARDS.map((card, idx) => {
             const isSelected = activeIndex === idx;
@@ -72,12 +72,12 @@ export function SectionCardGrid({ onHoverCard }: SectionCardGridProps) {
                 onMouseEnter={() => setActiveIndex(idx)}
                 className={`transition-all duration-200 flex items-center gap-1.5 ${
                   isSelected
-                    ? "font-bold text-[#FF6A00] scale-105"
-                    : "text-[#9CA3AF] hover:text-[#111111]"
+                    ? "font-bold text-[#F45A0A] scale-105"
+                    : "text-[#E9D8C0]/55 hover:text-[#FCFBF8]"
                 }`}
                 aria-label={`Jump to ${card.num}: ${card.title}`}
               >
-                {isSelected && <span className="h-px w-2 bg-[#FF6A00]" />}
+                {isSelected && <span className="h-px w-2 bg-[#F45A0A]" />}
                 <span>{card.num}</span>
               </a>
             );

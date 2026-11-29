@@ -1,0 +1,8 @@
+<svg width="120" height="85" viewBox="0 0 120 85" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(35, 6) scale(0.55)">
+    <path d="M56.9686 0H90.4318V80L56.9686 0Z" fill="#EB1000"/>
+    <path d="M33.4632 0H0V80L33.4632 0Z" fill="#EB1000"/>
+    <path d="M45.1821 29.4668L66.5199 80.0002H52.5657L46.1982 63.9461H30.6182L45.1821 29.4668Z" fill="#EB1000"/>
+  </g>
+  <text x="60" y="70" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-weight="700" font-size="16" letter-spacing="-0.02em" fill="#E52222">Adobe</text>
+</svg>

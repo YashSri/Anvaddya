@@ -11,7 +11,7 @@ export function AnimatedMenuToggle({
     <button
       type="button"
       onClick={onClick}
-      className={`group flex h-11 w-11 items-center justify-center rounded-full border border-[#E5E7EB] bg-transparent text-[#111111] transition-all duration-200 hover:border-[#111111] hover:bg-[#FCFBF8] focus:outline-none focus:ring-2 focus:ring-[#FF6A00] focus:ring-offset-2 active:scale-95 ${className}`}
+      className={`group flex h-11 w-11 items-center justify-center rounded-full border border-[#2B1810]/15 bg-transparent text-[#2B1810] transition-all duration-200 hover:border-[#2B1810] hover:bg-[#E9D8C0]/45 focus:outline-none focus:ring-2 focus:ring-[#F45A0A] focus:ring-offset-2 active:scale-95 ${className}`}
       aria-expanded={isOpen}
       aria-controls="mobile-navigation-drawer"
       aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
@@ -36,7 +36,7 @@ export function AnimatedMenuToggle({
           className="origin-center transition-all duration-300 ease-out"
           style={{
             transform: isOpen ? "translateY(4px) rotate(45deg)" : "translateY(0) rotate(0)",
-            stroke: isOpen ? "#FF6A00" : "currentColor",
+            stroke: isOpen ? "#F45A0A" : "currentColor",
           }}
         />
         {/* Middle bar (fades out when open) */}
@@ -59,7 +59,7 @@ export function AnimatedMenuToggle({
           className="origin-center transition-all duration-300 ease-out"
           style={{
             transform: isOpen ? "translateY(-4px) rotate(-45deg)" : "translateY(0) rotate(0)",
-            stroke: isOpen ? "#FF6A00" : "currentColor",
+            stroke: isOpen ? "#F45A0A" : "currentColor",
           }}
         />
       </svg>

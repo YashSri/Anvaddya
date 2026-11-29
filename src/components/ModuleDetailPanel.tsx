@@ -45,7 +45,7 @@ export function ModuleDetailPanel({
     >
       {/* Semi-opaque flat backdrop */}
       <div
-        className="absolute inset-0 bg-[#111111]/30 transition-opacity duration-200"
+        className="absolute inset-0 bg-[#2B1810]/30 transition-opacity duration-200"
         onClick={onClose}
         aria-hidden="true"
       />
@@ -53,19 +53,19 @@ export function ModuleDetailPanel({
       {/* Detail Card Panel */}
       <div
         ref={panelRef}
-        className="relative z-10 w-full max-w-lg border border-[#111111] bg-[#FFFFFF] p-6 shadow-xl transition-all duration-200 sm:p-8"
+        className="relative z-10 w-full max-w-lg border border-[#2B1810] bg-[#FFFFFF] p-6 shadow-xl transition-all duration-200 sm:p-8"
       >
         {/* Card Header */}
-        <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-4">
+        <div className="flex items-center justify-between border-b border-[#2B1810/12] pb-4">
           <div className="flex items-center gap-3">
-            <span className="flex h-9 w-9 items-center justify-center border border-[#FF6A00] bg-[#FCFBF8] text-[#FF6A00]">
-              <CircuitIcon name={module.iconName} className="h-5 w-5" strokeColor="#FF6A00" />
+            <span className="flex h-9 w-9 items-center justify-center border border-[#F45A0A] bg-[#FCFBF8] text-[#F45A0A]">
+              <CircuitIcon name={module.iconName} className="h-5 w-5" strokeColor="#F45A0A" />
             </span>
             <div>
-              <span className="text-[0.68rem] font-mono font-bold uppercase tracking-[0.2em] text-[#FF6A00]">
+              <span className="text-[0.68rem] font-mono font-bold uppercase tracking-[0.2em] text-[#F45A0A]">
                 {module.index} // {module.microLabel}
               </span>
-              <span className="block text-xs font-mono text-[#6B7280]">
+              <span className="block text-xs font-mono text-[#6A625C]">
                 {module.annotation}
               </span>
             </div>
@@ -74,7 +74,7 @@ export function ModuleDetailPanel({
             ref={closeBtnRef}
             type="button"
             onClick={onClose}
-            className="flex h-8 w-8 items-center justify-center border border-[#E5E7EB] text-[#111111] transition-colors hover:border-[#111111] hover:text-[#FF6A00]"
+            className="flex h-8 w-8 items-center justify-center border border-[#2B1810/12] text-[#2B1810] transition-colors hover:border-[#2B1810] hover:text-[#F45A0A]"
             aria-label="Close detail panel"
           >
             <X className="h-4 w-4" />
@@ -83,31 +83,31 @@ export function ModuleDetailPanel({
 
         {/* Content Body */}
         <div className="py-5">
-          <h3 className="text-xl font-bold tracking-tight text-[#111111] sm:text-2xl">
+          <h3 className="text-xl font-bold tracking-tight text-[#2B1810] sm:text-2xl">
             {module.title}
-            <span className="ml-2 font-normal text-[#6B7280]">· {module.subtitle}</span>
+            <span className="ml-2 font-normal text-[#6A625C]">· {module.subtitle}</span>
           </h3>
 
-          <div className="mt-2.5 inline-flex items-center gap-1.5 border border-[#E5E7EB] bg-[#FCFBF8] px-2.5 py-1 text-xs font-mono text-[#111111]">
-            <Layers className="h-3 w-3 text-[#FF6A00]" />
+          <div className="mt-2.5 inline-flex items-center gap-1.5 border border-[#2B1810/12] bg-[#FCFBF8] px-2.5 py-1 text-xs font-mono text-[#2B1810]">
+            <Layers className="h-3 w-3 text-[#F45A0A]" />
             <span>{module.stage}</span>
           </div>
 
-          <p className="mt-4 text-sm leading-relaxed text-[#111111]">
+          <p className="mt-4 text-sm leading-relaxed text-[#2B1810]">
             {module.description}
           </p>
 
-          <div className="mt-5 border-t border-[#E5E7EB] pt-4">
-            <span className="text-xs font-mono uppercase tracking-wider text-[#6B7280]">
+          <div className="mt-5 border-t border-[#2B1810/12] pt-4">
+            <span className="text-xs font-mono uppercase tracking-wider text-[#6A625C]">
               Primary Domain Link
             </span>
             <div className="mt-1 flex items-center justify-between">
-              <span className="text-sm font-semibold text-[#111111]">
+              <span className="text-sm font-semibold text-[#2B1810]">
                 {module.domain}
               </span>
               <Link
                 href={module.domainHref}
-                className="inline-flex items-center gap-1 text-xs font-mono text-[#FF6A00] hover:underline"
+                className="inline-flex items-center gap-1 text-xs font-mono text-[#F45A0A] hover:underline"
               >
                 <span>View Domain</span>
                 <ExternalLink className="h-3 w-3" />
@@ -117,10 +117,10 @@ export function ModuleDetailPanel({
         </div>
 
         {/* Action Button */}
-        <div className="border-t border-[#E5E7EB] pt-5">
+        <div className="border-t border-[#2B1810/12] pt-5">
           <Link
             href={module.actionHref}
-            className="group flex w-full items-center justify-center gap-2 border border-[#FF6A00] bg-[#FF6A00] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#FFFFFF] transition-all hover:bg-[#111111] hover:border-[#111111]"
+            className="group flex w-full items-center justify-center gap-2 border border-[#F45A0A] bg-[#F45A0A] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#FFFFFF] transition-all hover:bg-[#2B1810] hover:border-[#2B1810]"
           >
             <span>{module.actionLabel}</span>
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

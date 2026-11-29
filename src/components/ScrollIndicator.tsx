@@ -16,12 +16,12 @@ export function ScrollIndicator({ className = "" }: { className?: string }) {
     <button
       type="button"
       onClick={handleScrollDown}
-      className={`hero-scroll-indicator group inline-flex items-center gap-3 font-mono text-[0.72rem] uppercase tracking-[0.2em] text-[#6B7280] transition-colors hover:text-[#111111] focus:outline-none ${className}`}
+      className={`hero-scroll-indicator group inline-flex items-center gap-3 font-mono text-[0.72rem] uppercase tracking-[0.2em] text-[#6A625C] transition-colors hover:text-[#2B1810] focus:outline-none ${className}`}
       aria-label="Scroll down to explore programme"
     >
       <span>Explore Ecosystem</span>
-      <span className="flex h-7 w-7 items-center justify-center border border-[#E5E7EB] bg-[#FFFFFF] transition-all duration-200 group-hover:border-[#111111] group-hover:translate-y-1">
-        <ArrowDown className="h-3.5 w-3.5 text-[#FF6A00]" />
+      <span className="flex h-7 w-7 items-center justify-center border border-[#2B1810/12] bg-[#FFFFFF] transition-all duration-200 group-hover:border-[#2B1810] group-hover:translate-y-1">
+        <ArrowDown className="h-3.5 w-3.5 text-[#F45A0A]" />
       </span>
     </button>
   );

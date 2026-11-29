@@ -1,8 +1,16 @@
 import type { Metadata } from "next";
-import { ButtonLink } from "@/components/Button";
-import { CtaBand, PageHero } from "@/components/blocks";
+import Link from "next/link";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { RelatedPages } from "@/components/RelatedPages";
-import { Accent, Section, SectionHeading } from "@/components/Section";
+import { SchoolPartnershipCta } from "@/components/cta/SchoolPartnershipCta";
+import { SubpageHero } from "@/components/forge/SubpageHero";
+import { ForgeBgArcs, SectionHeader } from "@/components/forge/ForgeMotion";
+import {
+  DrawerTiltGrid,
+  ZigZagSpineTimeline,
+  type DrawerTiltItem,
+  type SpineStepItem,
+} from "@/components/forge/ForgeCardLayouts";
 import { events, masterclassFields } from "@/content/events";
 import { cta } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
@@ -15,82 +23,126 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function EventsPage() {
+  const annualSpineItems: SpineStepItem[] = events.map((e, i) => ({
+    badge: `Format 0${i + 1} · ${e.when}`,
+    title: e.title,
+    body: e.body,
+    tags: e.tags,
+  }));
+
+  const masterclassDrawers: DrawerTiltItem[] = masterclassFields.map((m, i) => ({
+    num: `0${i + 1}`,
+    label: "Masterclass Field",
+    title: m.title,
+    body: m.body,
+    drawerTitle: "Interactive Case Study",
+    drawerNote: `${m.body} Students review authentic system constraints and live engineering trade-offs rather than generic career talks.`,
+  }));
+
   return (
-    <>
-      <PageHero
+    <div className="bg-[#FCFBF8] text-[#2B1810]">
+      {/* HERO — UNIFIED ARCHITECTURAL BLUEPRINT SHELL */}
+      <SubpageHero
         crumbs={[{ label: "Events & Experiences", href: "/events" }]}
-        eyebrow="Events & Experiences"
+        railIndex={8}
+        eyebrow="Events & Experiences · Annual Rhythm"
         title={
           <>
-            A year with <Accent>moments</Accent> to share the work
+            A year with{" "}
+            <span className="font-[family-name:var(--font-serif)] italic font-normal text-[#F45A0A]">
+              moments
+            </span>{" "}
+            to share the work
           </>
         }
         intro="Signature formats give students regular opportunities to build intensively, collaborate across grades, and present their work to real audiences."
-      >
-        <ButtonLink href={cta.primary.href}>{cta.primary.label}</ButtonLink>
-      </PageHero>
+        asideTitle="Annual Calendar"
+        asideSubtitle="Milestones & Live Showcases"
+        asideStats={[
+          { value: "4", label: "Signature annual formats" },
+          { value: "6", label: "Practitioner field lenses" },
+          { value: "Jan", label: "Annual Expo & Symposium" },
+          { value: "Monthly", label: "Applied masterclasses" },
+        ]}
+        asideNote="Every event serves as a deadline and stage for students to test builds and defend reasoning."
+        actions={
+          <>
+            <Link
+              href={cta.primary.href}
+              className="group inline-flex items-center justify-center gap-2 rounded-full border border-[#F45A0A] bg-[#F45A0A] px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-150 hover:bg-[#D94B06] hover:border-[#D94B06] active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-[#F45A0A] focus:ring-offset-2"
+            >
+              <span>{cta.primary.label}</span>
+              <ArrowUpRight className="h-4 w-4 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </Link>
 
-      <Section labelledBy="formats-title">
-        <SectionHeading
-          id="formats-title"
-          eyebrow="Programme formats"
-          title={
-            <>
-              Four signature <Accent>formats</Accent>
-            </>
-          }
-          intro="These are planned programme components. Dates and details are confirmed with each partner school."
-        />
+            <a
+              href="#annual-timeline"
+              className="group inline-flex items-center justify-center gap-2 rounded-full border border-[#2B1810/25] bg-white px-7 py-3.5 text-sm font-semibold text-[#2B1810] shadow-sm transition-all duration-150 hover:border-[#2B1810] hover:bg-[#E9D8C0/45] active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-[#2B1810] focus:ring-offset-2"
+            >
+              <span>Four Signature Formats</span>
+              <ArrowDown className="h-4 w-4 transition-transform duration-150 group-hover:translate-y-0.5" />
+            </a>
 
-        <ol className="relative mt-14 space-y-6 before:absolute before:bottom-0 before:left-[1.1rem] before:top-0 before:w-px before:bg-line md:before:left-1/2">
-          {events.map((e, i) => (
-            <li key={e.id} className="reveal relative grid gap-6 pl-12 md:grid-cols-2 md:gap-12 md:pl-0">
-              <span
-                aria-hidden
-                className="absolute left-2 top-8 h-5 w-5 rounded-full border-4 border-white bg-brand-500 shadow md:left-1/2 md:-translate-x-1/2"
-              />
-              <div className={i % 2 === 1 ? "md:order-2" : "md:text-right"}>
-                <p className="text-sm font-bold uppercase tracking-[0.18em] text-brand-700 md:pt-7">{e.when}</p>
-              </div>
-              <article className={`rounded-[var(--radius-card)] border border-line bg-white p-7 shadow-sm ${i % 2 === 1 ? "md:order-1" : ""}`}>
-                <h3 className="display text-3xl sm:text-4xl">{e.title}</h3>
-                <p className="mt-3 leading-relaxed text-ink-soft">{e.body}</p>
-                <ul className="mt-5 flex flex-wrap gap-2">
-                  {e.tags.map((t) => (
-                    <li key={t} className="rounded-full bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-800">
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            </li>
-          ))}
-        </ol>
-      </Section>
+            <a
+              href="#masterclasses"
+              className="group inline-flex items-center justify-center gap-2 rounded-full border border-transparent px-5 py-3.5 text-sm font-semibold text-[#6A625C] transition-colors duration-150 hover:text-[#2B1810]"
+            >
+              <span>Practitioner Masterclasses</span>
+              <ArrowDown className="h-4 w-4 transition-transform duration-150 group-hover:translate-y-0.5" />
+            </a>
+          </>
+        }
+      />
 
-      <Section tone="night" labelledBy="masterclass-title">
-        <SectionHeading
-          id="masterclass-title"
-          eyebrow="Practitioner Masterclasses"
-          title={
-            <>
-              Real challenges from people who <Accent>do the work</Accent>
-            </>
-          }
-          intro="Monthly structured sessions are designed to draw on practitioners from fields like these."
-        />
-        <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {masterclassFields.map((m) => (
-            <li key={m.title} className="reveal rounded-[var(--radius-card)] border border-white/10 bg-night-800 p-7">
-              <h3 className="text-lg font-bold text-brand-300">{m.title}</h3>
-              <p className="mt-2 leading-relaxed text-white/75">{m.body}</p>
-            </li>
-          ))}
-        </ul>
-      </Section>
+      {/* SECTION 1: FOUR SIGNATURE FORMATS — FORGE LAYOUT B: ZIG-ZAG SPINE TIMELINE */}
+      <section id="annual-timeline" className="py-16 sm:py-24 border-b border-[#2B1810/12] bg-[#FCFBF8]" aria-labelledby="formats-title">
+        <div className="mx-auto w-full max-w-[1720px] px-4 sm:px-8 lg:px-12">
+          <SectionHeader
+            id="formats-title"
+            eyebrow="Programme Formats · Annual Calendar"
+            title={
+              <>
+                Four signature{" "}
+                <span className="font-[family-name:var(--font-serif)] italic font-normal text-[#F45A0A]">
+                  formats
+                </span>
+              </>
+            }
+            intro="These are planned programme components. Dates and details are confirmed with each partner school."
+            className="mb-14"
+          />
+
+          <ZigZagSpineTimeline items={annualSpineItems} />
+        </div>
+      </section>
+
+      {/* SECTION 2: PRACTITIONER MASTERCLASSES — FORGE LAYOUT H1: TILT + DRAWER OVERLAY */}
+      <section id="masterclasses" className="relative overflow-hidden bg-[#2B1810] text-[#FCFBF8] py-16 sm:py-24 border-b border-[#E9D8C0/16]" aria-labelledby="masterclass-title">
+        <ForgeBgArcs tone="dark" />
+
+        <div className="relative z-10 mx-auto w-full max-w-[1720px] px-4 sm:px-8 lg:px-12">
+          <SectionHeader
+            id="masterclass-title"
+            tone="dark"
+            eyebrow="Practitioner Masterclasses · Applied Perspectives"
+            title={
+              <>
+                Real challenges from people who{" "}
+                <span className="font-[family-name:var(--font-serif)] italic font-normal text-[#F45A0A]">
+                  do the work
+                </span>
+              </>
+            }
+            intro="Monthly structured sessions are designed to draw on practitioners from fields like these. No individual practitioners are named; sessions focus on authentic technical constraints."
+            className="mb-12"
+          />
+
+          <DrawerTiltGrid items={masterclassDrawers} />
+        </div>
+      </section>
 
       <RelatedPages from="events" />
-      <CtaBand />
-    </>
+      <SchoolPartnershipCta />
+    </div>
   );
 }

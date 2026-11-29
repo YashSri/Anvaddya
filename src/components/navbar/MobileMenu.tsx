@@ -70,7 +70,7 @@ export function MobileMenu({
     >
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-[#111111]/45 transition-opacity duration-300"
+        className="fixed inset-0 bg-[#2B1810]/45 transition-opacity duration-300"
         onClick={onClose}
         aria-hidden="true"
       />
@@ -78,20 +78,20 @@ export function MobileMenu({
       {/* Drawer Container */}
       <div
         ref={drawerRef}
-        className="relative z-10 flex h-full w-full max-w-md flex-col justify-between border-l border-[#E5E7EB] bg-[#FCFBF8] p-6 shadow-2xl transition-transform duration-300 ease-out"
+        className="relative z-10 flex h-full w-full max-w-md flex-col justify-between border-l border-[#2B1810/12] bg-[#FCFBF8] p-6 shadow-2xl transition-transform duration-300 ease-out"
       >
         {/* Header */}
-        <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-4">
+        <div className="flex items-center justify-between border-b border-[#2B1810/12] pb-4">
           <div className="flex items-center gap-2">
-            <span className="h-2 w-2 rounded-none bg-[#FF6A00]" aria-hidden="true" />
-            <span className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-[#111111]">
+            <span className="h-2 w-2 rounded-none bg-[#F45A0A]" aria-hidden="true" />
+            <span className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-[#2B1810]">
               Directory Index
             </span>
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E5E7EB] bg-white text-[#111111] transition-colors hover:border-[#111111] hover:text-[#FF6A00]"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-[#2B1810/12] bg-white text-[#2B1810] transition-colors hover:border-[#2B1810] hover:text-[#F45A0A]"
             aria-label="Close navigation drawer"
           >
             <X className="h-4 w-4" />
@@ -100,7 +100,7 @@ export function MobileMenu({
 
         {/* Links List with Staggered Visual Feel */}
         <nav aria-label="Mobile Directory" className="my-4 flex-1 overflow-y-auto pr-1">
-          <ul className="divide-y divide-[#E5E7EB]">
+          <ul className="divide-y divide-[#2B1810/12]">
             {MOBILE_NAV_ITEMS.map((item) => (
               <li key={item.href}>
                 <Link
@@ -109,19 +109,19 @@ export function MobileMenu({
                   className="group flex min-h-[48px] items-baseline justify-between py-3 transition-colors hover:pl-1.5"
                 >
                   <div className="flex items-baseline gap-3">
-                    <span className="font-mono text-xs text-[#6B7280] group-hover:text-[#FF6A00]">
+                    <span className="font-mono text-xs text-[#6A625C] group-hover:text-[#F45A0A]">
                       {item.index}
                     </span>
                     <div>
-                      <span className="text-base font-semibold text-[#111111] group-hover:text-[#FF6A00] transition-colors">
+                      <span className="text-base font-semibold text-[#2B1810] group-hover:text-[#F45A0A] transition-colors">
                         {item.label}
                       </span>
-                      <span className="mt-0.5 block text-xs text-[#6B7280]">
+                      <span className="mt-0.5 block text-xs text-[#6A625C]">
                         {item.description}
                       </span>
                     </div>
                   </div>
-                  <ArrowRight className="h-3.5 w-3.5 text-[#6B7280] opacity-0 transition-all group-hover:translate-x-1 group-hover:text-[#FF6A00] group-hover:opacity-100" />
+                  <ArrowRight className="h-3.5 w-3.5 text-[#6A625C] opacity-0 transition-all group-hover:translate-x-1 group-hover:text-[#F45A0A] group-hover:opacity-100" />
                 </Link>
               </li>
             ))}
@@ -129,15 +129,15 @@ export function MobileMenu({
         </nav>
 
         {/* Bottom Details & CTA */}
-        <div className="border-t border-[#E5E7EB] pt-4">
-          <div className="mb-4 flex flex-col gap-1.5 font-mono text-xs text-[#6B7280]">
+        <div className="border-t border-[#2B1810/12] pt-4">
+          <div className="mb-4 flex flex-col gap-1.5 font-mono text-xs text-[#6A625C]">
             <div className="flex items-center gap-2">
-              <MapPin className="h-3.5 w-3.5 text-[#FF6A00]" />
+              <MapPin className="h-3.5 w-3.5 text-[#F45A0A]" />
               <span>{site.contact.headquarters}</span>
             </div>
             <div className="flex items-center gap-2">
-              <Mail className="h-3.5 w-3.5 text-[#FF6A00]" />
-              <a href={`mailto:${site.contact.email}`} className="hover:text-[#111111]">
+              <Mail className="h-3.5 w-3.5 text-[#F45A0A]" />
+              <a href={`mailto:${site.contact.email}`} className="hover:text-[#2B1810]">
                 {site.contact.email}
               </a>
             </div>
@@ -146,7 +146,7 @@ export function MobileMenu({
           <Link
             href={cta.primary.href}
             onClick={onClose}
-            className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-[10px] bg-[#FF6A00] px-5 py-3 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#E65F00]"
+            className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-[10px] bg-[#F45A0A] px-5 py-3 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#D94B06]"
           >
             <span>Discuss a School Partnership</span>
             <ArrowRight className="h-4 w-4" />

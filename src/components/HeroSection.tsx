@@ -74,7 +74,7 @@ export function HeroSection() {
         <svg className="h-full w-full" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <pattern id="hero-grid" width="60" height="60" patternUnits="userSpaceOnUse">
-              <circle cx="30" cy="30" r="0.75" fill="#D1D5DB" />
+              <circle cx="30" cy="30" r="0.75" fill="#2B1810" fillOpacity="0.22" />
             </pattern>
           </defs>
           <rect width="100%" height="100%" fill="url(#hero-grid)" />
@@ -84,20 +84,19 @@ export function HeroSection() {
       <div className="relative z-10 mx-auto w-full max-w-[1720px] px-4 sm:px-8 lg:px-12">
         <div className="flex items-stretch gap-6 lg:gap-10">
           {/* ========================================================== */}
-          {/* FAR-LEFT VERTICAL RAIL (Exact match to Image 2)            */}
-          {/* ========================================================== */}
-          <div className="hidden lg:flex w-12 shrink-0 flex-col justify-between py-2 border-r border-[#E5E7EB]/70 pr-4 select-none">
+          {/* FAR-LEFT VERTICAL RAIL */}
+          <div className="hidden lg:flex w-12 shrink-0 flex-col justify-between py-2 border-r border-[#2B1810]/12 pr-4 select-none">
             {/* Top Stage Numbers */}
             <div className="flex flex-col items-center gap-3 font-mono text-xs">
-              <span className="font-bold text-[#FF6A00]">01</span>
-              <span className="h-6 w-[2px] bg-[#FF6A00]" aria-hidden="true" />
-              <span className="text-[#9CA3AF] transition-colors hover:text-[#111111] cursor-pointer">02</span>
-              <span className="text-[#9CA3AF] transition-colors hover:text-[#111111] cursor-pointer">03</span>
-              <span className="text-[#9CA3AF] transition-colors hover:text-[#111111] cursor-pointer">04</span>
+              <span className="font-bold text-[#F45A0A]">01</span>
+              <span className="h-6 w-[2px] bg-[#F45A0A]" aria-hidden="true" />
+              <span className="text-[#6A625C] transition-colors hover:text-[#2B1810] cursor-pointer">02</span>
+              <span className="text-[#6A625C] transition-colors hover:text-[#2B1810] cursor-pointer">03</span>
+              <span className="text-[#6A625C] transition-colors hover:text-[#2B1810] cursor-pointer">04</span>
             </div>
 
             {/* Bottom Stacked Micro Text */}
-            <div className="flex flex-col gap-1 text-[0.62rem] font-mono tracking-widest text-[#9CA3AF]">
+            <div className="flex flex-col gap-1 text-[0.62rem] font-mono tracking-widest text-[#6A625C]">
               <span>IDEAS</span>
               <span>PEOPLE</span>
               <span>TECH</span>
@@ -120,7 +119,7 @@ export function HeroSection() {
                 <AnimatedHeadline className="mt-5 sm:mt-6" />
 
                 {/* 3. Supporting Description */}
-                <p className="hero-description mt-5 sm:mt-6 max-w-xl text-sm leading-relaxed text-[#6B7280] sm:text-base">
+                <p className="hero-description mt-5 sm:mt-6 max-w-xl text-sm leading-relaxed text-[#6A625C] sm:text-base">
                   Anvaddya Orbit brings applied STEM, robotics, IoT, AI, research, and real-world problem-solving into the
                   school journey. Students move beyond memorising concepts to experimenting, building, testing ideas, and
                   documenting what they learn.

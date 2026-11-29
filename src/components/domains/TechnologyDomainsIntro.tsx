@@ -28,22 +28,23 @@ export function TechnologyDomainsIntro({
       <div>
         {/* Eyebrow */}
         <div className="flex items-center gap-2.5">
-          <span className="h-2 w-2 rounded-full bg-[#FF6A00]" aria-hidden="true" />
-          <span className="text-xs font-mono font-bold uppercase tracking-[0.2em] text-[#FF6A00]">
-            TECHNOLOGY DOMAINS
+          <span className="h-1.5 w-1.5 bg-[#F45A0A]" aria-hidden="true" />
+          <span className="text-xs font-mono font-medium uppercase tracking-[0.15em] text-[#F45A0A]">
+            Technology Domains
           </span>
-          <span className="h-px w-8 bg-[#FF6A00]/50" aria-hidden="true" />
+          <span className="h-px w-8 bg-[#F45A0A]/30" aria-hidden="true" />
         </div>
 
-        {/* Headline with orange accent */}
-        <h2 className="mt-5 text-3xl sm:text-4xl lg:text-[2.75rem] font-bold leading-[1.08] tracking-[-0.03em] text-[#111111]">
-          Explore
-          <br />
-          Our <span className="text-[#FF6A00]">Domains.</span>
+        {/* Headline with signature serif accent */}
+        <h2 className="mt-5 text-3xl sm:text-4xl lg:text-[2.75rem] font-bold leading-[1.08] tracking-[-0.03em] text-[#2B1810]">
+          Explore our{" "}
+          <span className="font-[family-name:var(--font-serif)] italic font-normal text-[#F45A0A]">
+            domains
+          </span>
         </h2>
 
         {/* Supporting copy */}
-        <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#6B7280] max-w-sm">
+        <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#6A625C] max-w-sm">
           From sky to soil, from health to climate — students work on real-world challenges across diverse technology domains.
         </p>
       </div>
@@ -60,8 +61,8 @@ export function TechnologyDomainsIntro({
             aria-label="Previous domain slide"
             className={`flex h-11 w-11 items-center justify-center rounded-full border transition-all duration-150 active:scale-95 ${
               canPrev
-                ? "border-gray-300 text-[#111111] hover:border-[#111111] hover:bg-white"
-                : "border-gray-200 text-gray-300 cursor-not-allowed opacity-50"
+                ? "border-[#2B1810]/25 text-[#2B1810] hover:border-[#2B1810] hover:bg-white"
+                : "border-[#2B1810]/10 text-[#6A625C]/40 cursor-not-allowed opacity-50"
             }`}
           >
             <ArrowLeft className="h-4 w-4" />
@@ -75,24 +76,24 @@ export function TechnologyDomainsIntro({
             aria-label="Next domain slide"
             className={`flex h-11 w-11 items-center justify-center rounded-full transition-all duration-150 shadow-sm active:scale-95 ${
               canNext
-                ? "bg-[#FF6A00] text-white hover:bg-[#E65F00]"
-                : "bg-gray-200 text-gray-400 cursor-not-allowed opacity-60"
+                ? "bg-[#F45A0A] text-white hover:bg-[#D94B06]"
+                : "bg-[#E9D8C0] text-[#6A625C] cursor-not-allowed opacity-60"
             }`}
           >
             <ArrowRight className="h-4 w-4" />
           </button>
 
           {/* Slide Counter */}
-          <div className="ml-2 font-mono text-xs font-semibold text-[#111111]">
-            <span className="text-[#FF6A00]">{currentNum}</span>
-            <span className="text-gray-400 mx-1">/</span>
-            <span className="text-gray-500">{totalNum}</span>
+          <div className="ml-2 font-mono text-xs font-semibold text-[#2B1810]">
+            <span className="text-[#F45A0A]">{currentNum}</span>
+            <span className="text-[#6A625C]/60 mx-1">/</span>
+            <span className="text-[#6A625C]">{totalNum}</span>
           </div>
 
           {/* Thin Progress Indicator Line */}
-          <div className="ml-1 h-[2px] w-16 bg-[#E5E7EB] rounded-full overflow-hidden">
+          <div className="ml-1 h-[2px] w-16 bg-[#E9D8C0] rounded-full overflow-hidden">
             <div
-              className="h-full bg-[#FF6A00] transition-all duration-300 ease-out"
+              className="h-full bg-[#F45A0A] transition-all duration-300 ease-out"
               style={{ width: `${progressPercent}%` }}
               aria-hidden="true"
             />

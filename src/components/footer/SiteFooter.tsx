@@ -75,13 +75,13 @@ export function SiteFooter() {
       ref={footerRef}
       id="site-footer"
       aria-label="Anvaddya Orbit Site Footer"
-      className="relative bg-[#FCFBF8] text-[#111111] overflow-hidden"
+      className="relative bg-[#2B1810] text-[#FCFBF8] overflow-hidden"
     >
       <div className="mx-auto w-full max-w-[1720px] px-4 sm:px-8 lg:px-12 pt-16 sm:pt-20 lg:pt-24">
         {/* Main 5-Section Editorial Grid with Vertical Dividers */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 xl:gap-12 pb-16 lg:pb-20">
           {/* Column 1: Brand (~32% on desktop) */}
-          <div className="footer-anim-brand lg:col-span-4 xl:col-span-4 lg:border-r lg:border-[#E5E7EB] lg:pr-8 xl:pr-12">
+          <div className="footer-anim-brand lg:col-span-4 xl:col-span-4 lg:border-r lg:border-[#E9D8C0]/16 lg:pr-8 xl:pr-12">
             <FooterBrand />
           </div>
 
@@ -111,7 +111,7 @@ export function SiteFooter() {
           </div>
 
           {/* Column 5: Contact & Socials (~24% on desktop, separated by vertical divider) */}
-          <div className="footer-anim-contact lg:col-span-3 xl:col-span-3 lg:border-l lg:border-[#E5E7EB] lg:pl-8 xl:pl-12">
+          <div className="footer-anim-contact lg:col-span-3 xl:col-span-3 lg:border-l lg:border-[#E9D8C0]/16 lg:pl-8 xl:pl-12">
             <FooterContactDetails />
           </div>
         </div>

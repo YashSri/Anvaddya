@@ -67,14 +67,14 @@ export function TechnologyDomainsSection() {
       ref={sectionRef}
       id="programme-glance"
       aria-label="Technology Domains and Programme Impact"
-      className="relative overflow-hidden bg-[#FCFBF8] py-14 sm:py-20 lg:py-24 border-b border-[#E5E7EB]"
+      className="relative overflow-hidden bg-[#FCFBF8] py-14 sm:py-20 lg:py-24 border-b border-[#2B1810]/12"
     >
       {/* Subtle blueprint coordinate background marks consistent with hero */}
       <div className="pointer-events-none absolute inset-0 z-0 select-none overflow-hidden opacity-30">
         <svg className="h-full w-full" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <pattern id="domains-grid" width="60" height="60" patternUnits="userSpaceOnUse">
-              <circle cx="30" cy="30" r="0.75" fill="#D1D5DB" />
+              <circle cx="30" cy="30" r="0.75" fill="#6A625C" />
             </pattern>
           </defs>
           <rect width="100%" height="100%" fill="url(#domains-grid)" />

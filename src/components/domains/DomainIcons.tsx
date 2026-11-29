@@ -1,6 +1,6 @@
 import React from "react";
 
-export function DomainIcon({ name, className = "h-6 w-6 text-[#FF6A00]" }: { name: string; className?: string }) {
+export function DomainIcon({ name, className = "h-6 w-6 text-[#F45A0A]" }: { name: string; className?: string }) {
   switch (name) {
     case "drone":
       return (

@@ -9,15 +9,15 @@ export function FooterContactDetails() {
     <div className="flex flex-col space-y-6">
       {/* Partnership Enquiries */}
       <div className="flex flex-col items-start">
-        <span className="text-[0.68rem] font-bold uppercase tracking-[0.2em] text-[#6B7280] mb-2.5">
+        <span className="text-[0.68rem] font-bold uppercase tracking-[0.2em] text-[#E9D8C0]/70 mb-2.5">
           PARTNERSHIP ENQUIRIES
         </span>
         <a
           href={`mailto:${site.contact.email}`}
-          className="group inline-flex items-center gap-2.5 text-sm font-medium text-[#111111] transition-colors duration-200 hover:text-[#FF6A00] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF6A00]"
+          className="group inline-flex items-center gap-2.5 text-sm font-medium text-[#FCFBF8] transition-colors duration-200 hover:text-[#F45A0A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F45A0A]"
           aria-label={`Send partnership enquiry to ${site.contact.email}`}
         >
-          <span className="flex h-5 w-5 shrink-0 items-center justify-center text-[#FF6A00]">
+          <span className="flex h-5 w-5 shrink-0 items-center justify-center text-[#F45A0A]">
             <svg
               viewBox="0 0 24 24"
               fill="none"
@@ -36,7 +36,7 @@ export function FooterContactDetails() {
             {site.contact.email}
             <span
               aria-hidden="true"
-              className="absolute bottom-0 left-0 h-[1px] w-full bg-[#FF6A00] origin-left scale-x-0 transition-transform duration-200 group-hover:scale-x-100"
+              className="absolute bottom-0 left-0 h-[1px] w-full bg-[#F45A0A] origin-left scale-x-0 transition-transform duration-200 group-hover:scale-x-100"
             />
           </span>
         </a>
@@ -44,11 +44,11 @@ export function FooterContactDetails() {
 
       {/* Headquarters */}
       <div className="flex flex-col items-start">
-        <span className="text-[0.68rem] font-bold uppercase tracking-[0.2em] text-[#6B7280] mb-2.5">
+        <span className="text-[0.68rem] font-bold uppercase tracking-[0.2em] text-[#E9D8C0]/70 mb-2.5">
           HEADQUARTERS
         </span>
-        <div className="inline-flex items-center gap-2.5 text-sm font-medium text-[#111111]">
-          <span className="flex h-5 w-5 shrink-0 items-center justify-center text-[#FF6A00]">
+        <div className="inline-flex items-center gap-2.5 text-sm font-medium text-[#FCFBF8]">
+          <span className="flex h-5 w-5 shrink-0 items-center justify-center text-[#F45A0A]">
             <svg
               viewBox="0 0 24 24"
               fill="none"
@@ -69,7 +69,7 @@ export function FooterContactDetails() {
 
       {/* Fine Horizontal Divider Line */}
       <div className="pt-2">
-        <span className="block h-px w-10 bg-[#E5E7EB] mb-5" aria-hidden="true" />
+        <span className="block h-px w-10 bg-[#E9D8C0]/20 mb-5" aria-hidden="true" />
         {/* Social Icons Strip */}
         <FooterSocialLinks />
       </div>

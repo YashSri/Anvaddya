@@ -1,10 +1,15 @@
 import { ImageResponse } from "next/og";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 
 export const alt = "Anvaddya Orbit — From Curiosity to Capability. From Capability to Evidence.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 export default function OpengraphImage() {
+  const flameData = readFileSync(join(process.cwd(), "public", "logo-flame.png"));
+  const dataUri = `data:image/png;base64,${flameData.toString("base64")}`;
+
   return new ImageResponse(
     (
       <div
@@ -14,8 +19,8 @@ export default function OpengraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "#431407",
-          color: "#ffffff",
+          background: "#FCFBF8",
+          color: "#2B1810",
           padding: "72px 80px",
           fontFamily: "serif",
           position: "relative",
@@ -24,35 +29,24 @@ export default function OpengraphImage() {
         <div
           style={{
             position: "absolute",
-            right: -140,
-            top: -140,
-            width: 560,
-            height: 560,
-            borderRadius: 9999,
-            border: "2px solid rgba(253,186,116,0.35)",
+            right: 80,
+            top: 95,
             display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
           }}
-        />
-        <div
-          style={{
-            position: "absolute",
-            right: 90,
-            top: 230,
-            width: 140,
-            height: 140,
-            borderRadius: 9999,
-            background: "#F97316",
-            display: "flex",
-          }}
-        />
-        <div style={{ display: "flex", fontSize: 26, letterSpacing: 6, textTransform: "uppercase", color: "#FDBA74", fontFamily: "sans-serif" }}>
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={dataUri} alt="" width={240} height={434} />
+        </div>
+        <div style={{ display: "flex", fontSize: 24, letterSpacing: 5, textTransform: "uppercase", color: "#F45A0A", fontFamily: "sans-serif", fontWeight: 700 }}>
           Anvaddya Orbit · School Innovation Ecosystem
         </div>
-        <div style={{ display: "flex", flexDirection: "column", fontSize: 76, lineHeight: 1.05, maxWidth: 960 }}>
+        <div style={{ display: "flex", flexDirection: "column", fontSize: 72, lineHeight: 1.05, maxWidth: 780 }}>
           <span>From Curiosity to Capability.</span>
-          <span style={{ color: "#FB923C", fontStyle: "italic" }}>From Capability to Evidence.</span>
+          <span style={{ color: "#F45A0A", fontStyle: "italic" }}>From Capability to Evidence.</span>
         </div>
-        <div style={{ display: "flex", fontSize: 26, color: "rgba(255,255,255,0.75)", fontFamily: "sans-serif" }}>
+        <div style={{ display: "flex", fontSize: 26, color: "#6A625C", fontFamily: "sans-serif" }}>
           Applied STEM, robotics, IoT, AI and research for Classes 1–12
         </div>
       </div>

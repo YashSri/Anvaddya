@@ -20,17 +20,17 @@ export function NavLink({
       href={href}
       onClick={onClick}
       aria-current={isActive ? "page" : undefined}
-      className={`group relative inline-flex items-center py-2 text-[0.92rem] font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-[#FF6A00] focus:ring-offset-2 rounded-sm ${
+      className={`group relative inline-flex items-center py-2 text-[0.92rem] font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-[#F45A0A] focus:ring-offset-2 rounded-sm ${
         isActive
-          ? "text-[#FF6A00] font-semibold"
-          : "text-[#111111] hover:text-[#FF6A00]"
+          ? "text-[#F45A0A] font-semibold"
+          : "text-[#2B1810] hover:text-[#F45A0A]"
       } ${className}`}
     >
       <span>{children}</span>
 
       {/* Animated thin orange underline from left to right */}
       <span
-        className={`absolute bottom-0 left-0 h-[2px] w-full bg-[#FF6A00] transition-transform duration-200 ease-out origin-left ${
+        className={`absolute bottom-0 left-0 h-[2px] w-full bg-[#F45A0A] transition-transform duration-200 ease-out origin-left ${
           isActive
             ? "scale-x-100"
             : "scale-x-0 group-hover:scale-x-100"

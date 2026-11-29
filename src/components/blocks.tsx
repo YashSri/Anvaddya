@@ -196,7 +196,7 @@ export function Steps({
 /* ---------------------------------------------------------------- CtaBand */
 
 export function CtaBand({
-  title = "Bring Applied Learning Into Your School",
+  title = "Bring Applied Learning Into your school",
   body = "Explore how Anvaddya Orbit can complement your school's learning environment and help students turn curiosity into demonstrable capability.",
   button = "Start a Conversation",
 }: {
@@ -204,14 +204,16 @@ export function CtaBand({
   body?: string;
   button?: string;
 }) {
-  const isDefaultTitle = title === "Bring Applied Learning Into Your School";
-  
+  const isDefaultTitle =
+    title === "Bring Applied Learning Into Your School" ||
+    title === "Bring Applied Learning Into your school";
+
   return (
     <SchoolPartnershipCta
-      eyebrow="READY FOR WHAT'S NEXT?"
+      eyebrow="School Partnership"
       titleLine1={isDefaultTitle ? "Bring Applied" : title}
       titleLine2={isDefaultTitle ? "Learning Into" : ""}
-      titleAccent={isDefaultTitle ? "Your School." : ""}
+      titleAccent={isDefaultTitle ? "your school" : ""}
       body={body}
       buttonLabel={button}
       buttonHref={cta.primary.href}

@@ -63,7 +63,7 @@ export function WhatIsOrbitSection() {
       ref={sectionRef}
       id="what-is-orbit"
       aria-label="What is Orbit — Parallel Learning Layer for Schools"
-      className="relative overflow-hidden bg-[#FCFBF8] py-16 sm:py-24 lg:py-28 border-b border-[#E5E7EB]"
+      className="relative overflow-hidden bg-[#E9D8C0]/45 py-16 sm:py-24 lg:py-28 border-b border-[#2B1810]/12"
     >
       {/* 2D Animated Blueprint Background (Arcs, Dotted Grid, Synchronized Connectors) */}
       <OrbitBackground activeIndex={effectiveIndex} inView={inView} />

@@ -6,8 +6,8 @@ import { CurrentYear } from "@/components/CurrentYear";
 
 export function FooterLegalStrip() {
   return (
-    <div className="border-t border-[#E5E7EB] pt-8 pb-12">
-      <div className="flex flex-col gap-4 text-xs text-[#6B7280] sm:flex-row sm:items-center sm:justify-between font-normal">
+    <div className="border-t border-[#E9D8C0]/16 pt-8 pb-12">
+      <div className="flex flex-col gap-4 text-xs text-[#E9D8C0]/75 sm:flex-row sm:items-center sm:justify-between font-normal">
         <p>
           © <CurrentYear /> {site.legalName}. All rights reserved.
         </p>

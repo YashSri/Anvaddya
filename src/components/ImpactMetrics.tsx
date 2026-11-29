@@ -73,21 +73,21 @@ export function ImpactMetrics({ className = "" }: { className?: string }) {
         <div key={metric.label} className="flex items-center gap-6 sm:gap-8">
           <div className="flex flex-col">
             <div className="flex items-baseline">
-              <span className="font-sans text-2xl font-bold tracking-tight text-[#111111] sm:text-3xl lg:text-4xl">
+              <span className="font-sans text-2xl font-bold tracking-tight text-[#2B1810] sm:text-3xl lg:text-4xl">
                 {counts[i]}
               </span>
-              <span className="font-sans text-xl font-bold tracking-tight text-[#111111] sm:text-2xl lg:text-3xl">
+              <span className="font-sans text-xl font-bold tracking-tight text-[#2B1810] sm:text-2xl lg:text-3xl">
                 {metric.suffix}
               </span>
             </div>
-            <span className="mt-1 text-[0.65rem] sm:text-[0.7rem] font-sans font-bold uppercase tracking-wider text-[#9CA3AF]">
+            <span className="mt-1 text-[0.65rem] sm:text-[0.7rem] font-sans font-bold uppercase tracking-wider text-[#6A625C]">
               {metric.label}
             </span>
           </div>
 
           {/* Vertical divider line between metrics */}
           {i < METRICS.length - 1 && (
-            <div className="h-9 w-[1px] bg-[#E5E7EB]" aria-hidden="true" />
+            <div className="h-9 w-[1px] bg-[#2B1810/15]" aria-hidden="true" />
           )}
         </div>
       ))}

@@ -1,20 +1,20 @@
 export function HeroEyebrow({ className = "" }: { className?: string }) {
   return (
-    <div className={`hero-eyebrow flex flex-wrap items-center gap-2 sm:gap-3 ${className}`}>
+    <div className={`hero-eyebrow flex flex-wrap items-center gap-2.5 sm:gap-3 ${className}`}>
       {/* Orange circle dot */}
-      <span className="hero-eyebrow-dot h-2 w-2 rounded-full bg-[#FF6A00] shrink-0" aria-hidden="true" />
-      
-      {/* Main eyebrow category */}
-      <span className="text-[0.68rem] sm:text-xs font-mono font-bold uppercase tracking-[0.2em] text-[#FF6A00]">
-        SCHOOL INNOVATION ECOSYSTEM
+      <span className="hero-eyebrow-dot h-2 w-2 rounded-full bg-[#F45A0A] shrink-0" aria-hidden="true" />
+
+      {/* Eyebrow Label */}
+      <span className="text-xs sm:text-[13px] font-semibold tracking-wider uppercase text-[#F45A0A]">
+        School Innovation Ecosystem
       </span>
 
-      {/* ANIM-TXT-03: Expanding Horizontal Eyebrow Wing */}
-      <span className="hero-eyebrow-line hidden sm:inline-block h-[1.5px] w-10 bg-[#FF6A00]/70 origin-left" aria-hidden="true" />
+      {/* Delicate horizontal rule */}
+      <span className="hero-eyebrow-line hidden sm:inline-block h-px w-8 bg-[#F45A0A]/40 origin-left" aria-hidden="true" />
 
-      {/* Sub-tags */}
-      <span className="text-[0.65rem] sm:text-[0.7rem] font-mono tracking-widest text-[#9CA3AF] uppercase">
-        IDEAS <span className="text-[#D1D5DB]">/</span> EXPERIMENT <span className="text-[#D1D5DB]">/</span> BUILD <span className="text-[#D1D5DB]">/</span> TEST <span className="text-[#D1D5DB]">/</span> IMPACT
+      {/* Concrete Curriculum Grade Band */}
+      <span className="text-xs font-medium text-[#6A625C]">
+        Classes 1 to 12 · Applied STEM Framework
       </span>
     </div>
   );
